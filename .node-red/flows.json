@@ -1,0 +1,1883 @@
+[
+    {
+        "id": "e1ef950d5d01c3d4",
+        "type": "tab",
+        "label": "GWT MONITORING",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "2756154a1494e110",
+        "type": "tab",
+        "label": "POMPA MONITORING",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "7a854e4c9533f08f",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "none",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "b8a5f6fc9d23f6d6",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094ce",
+            "bgPage": "#000000",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "ui_theme_ws",
+        "type": "ui-theme",
+        "name": "Clean",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#1f77b4",
+            "bgPage": "#f6f7fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#e6e8ef"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupPadding": "12px",
+            "groupGap": "12px"
+        }
+    },
+    {
+        "id": "ui_page_ws",
+        "type": "ui-page",
+        "name": "Water Sensor",
+        "ui": "7a854e4c9533f08f",
+        "path": "/water",
+        "icon": "water",
+        "layout": "grid",
+        "theme": "ui_theme_ws",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 3,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "fa614c4fc3af1be8",
+        "type": "ui-theme",
+        "name": "Clean",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#1f77b4",
+            "bgPage": "#f6f7fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#e6e8ef"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupPadding": "12px",
+            "groupGap": "12px"
+        }
+    },
+    {
+        "id": "ui_theme_clean_01",
+        "type": "ui-theme",
+        "name": "Clean Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#1f77b4",
+            "bgPage": "#f6f7fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#e6e8ef"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupPadding": "12px",
+            "groupGap": "12px"
+        }
+    },
+    {
+        "id": "ui_page_water_01",
+        "type": "ui-page",
+        "name": "Water",
+        "ui": "7a854e4c9533f08f",
+        "path": "water",
+        "icon": "water",
+        "layout": "grid",
+        "theme": "ui_theme_clean_01",
+        "order": 2,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "ui_theme_clean_final",
+        "type": "ui-theme",
+        "name": "Clean Pro Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0f62fe",
+            "bgPage": "#f4f6f8",
+            "groupBg": "#ffffff",
+            "groupOutline": "#e0e0e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupPadding": "12px",
+            "groupGap": "12px"
+        }
+    },
+    {
+        "id": "ui_theme_clean_final2",
+        "type": "ui-theme",
+        "name": "Clean Pro Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0f62fe",
+            "bgPage": "#f4f6f8",
+            "groupBg": "#ffffff",
+            "groupOutline": "#e0e0e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupPadding": "12px",
+            "groupGap": "12px"
+        }
+    },
+    {
+        "id": "ui_theme_01",
+        "type": "ui-theme",
+        "name": "Dark Theme",
+        "colors": {
+            "surface": "#111111",
+            "primary": "#0094ce",
+            "bgPage": "#000000",
+            "groupBg": "#000000",
+            "groupOutline": "#000000"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "0px",
+            "groupGap": "0px",
+            "groupBorderRadius": "0px",
+            "widgetGap": "0px"
+        }
+    },
+    {
+        "id": "ui_page_01",
+        "type": "ui-page",
+        "name": "GWT",
+        "ui": "7a854e4c9533f08f",
+        "path": "/gwt",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "ui_theme_01",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "2196ab1e1fd29c9c",
+        "type": "ui-page",
+        "name": "Page 1",
+        "ui": "7a854e4c9533f08f",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "ui_theme_01",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "5fba078d5d6da65d",
+        "type": "ui-group",
+        "name": "GROUND WATER TANK",
+        "page": "2196ab1e1fd29c9c",
+        "width": "4",
+        "height": "1",
+        "order": 2,
+        "showTitle": false,
+        "className": "tilefull",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "ui_group_pompa_img_01",
+        "type": "ui-group",
+        "name": "POMPA AIR",
+        "page": "2196ab1e1fd29c9c",
+        "width": "4",
+        "height": "1",
+        "order": 3,
+        "showTitle": false,
+        "className": "tilefull",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "theme_pompa_fixed",
+        "type": "ui-theme",
+        "name": "Dark Pompa",
+        "colors": {
+            "surface": "#111111",
+            "primary": "#00ff88",
+            "bgPage": "#000000",
+            "groupBg": "#000000",
+            "groupOutline": "#000000"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "0px",
+            "groupGap": "0px",
+            "groupBorderRadius": "0px",
+            "widgetGap": "0px"
+        }
+    },
+    {
+        "id": "69540b7dafe4a8ed",
+        "type": "ui-theme",
+        "name": "Dark Pompa",
+        "colors": {
+            "surface": "#111111",
+            "primary": "#00ff88",
+            "bgPage": "#000000",
+            "groupBg": "#000000",
+            "groupOutline": "#000000"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "0px",
+            "groupGap": "0px",
+            "groupBorderRadius": "0px",
+            "widgetGap": "0px"
+        }
+    },
+    {
+        "id": "13f02bd01ff7dabd",
+        "type": "ui-page",
+        "name": "Pompa Air",
+        "ui": "7a854e4c9533f08f",
+        "path": "/pompa",
+        "icon": "settings",
+        "layout": "grid",
+        "theme": "69540b7dafe4a8ed",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "0c86f735ac654d22",
+        "type": "inject",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Refresh Token (1 jam)",
+        "props": [],
+        "repeat": "3600",
+        "once": true,
+        "onceDelay": 0.5,
+        "topic": "",
+        "x": 110,
+        "y": 120,
+        "wires": [
+            [
+                "db191c4a2aefe4c9"
+            ]
+        ]
+    },
+    {
+        "id": "db191c4a2aefe4c9",
+        "type": "function",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Sign Token",
+        "func": "let crypto;\ntry { crypto = global.get('crypto'); } catch (e) { }\nif (!crypto) crypto = require('crypto');\n\nconst client_id = 'pqwe4vjkhgfmtk83rw3g'.trim();\nconst secret = '995b3c24221842eeb95e19021e4a337b'.trim();\n\nconst t = Date.now().toString();\nconst method = 'GET';\nconst urlPath = '/v1.0/token?grant_type=1';\n\nconst contentHash = crypto.createHash('sha256').update('').digest('hex');\nconst stringToSign = method + '\\n' + contentHash + '\\n' + '\\n' + urlPath;\n\nconst signStr = client_id + t + stringToSign;\nconst sign = crypto.createHmac('sha256', secret).update(signStr).digest('hex').toUpperCase();\n\nmsg.method = method;\nmsg.url = 'https://openapi-sg.iotbing.com' + urlPath;\nmsg.headers = { client_id, sign, t, sign_method: 'HMAC-SHA256' };\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 120,
+        "wires": [
+            [
+                "e141dce35fca2c20"
+            ]
+        ]
+    },
+    {
+        "id": "e141dce35fca2c20",
+        "type": "http request",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Get Token",
+        "method": "use",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 530,
+        "y": 120,
+        "wires": [
+            [
+                "2ab3c62357a78539"
+            ]
+        ]
+    },
+    {
+        "id": "2ab3c62357a78539",
+        "type": "function",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Save Token",
+        "func": "if (msg.payload && msg.payload.success) {\n  flow.set('tuya_access_token', msg.payload.result.access_token);\n  flow.set('tuya_token_expire', Date.now() + (msg.payload.result.expire_time * 1000));\n  node.status({fill:'green',shape:'dot',text:'Token OK'});\n} else {\n  node.status({fill:'red',shape:'ring',text:'Token FAIL'});\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 710,
+        "y": 120,
+        "wires": [
+            [
+                "efeed46ed573a9cb"
+            ]
+        ]
+    },
+    {
+        "id": "efeed46ed573a9cb",
+        "type": "debug",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Token",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 860,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "f0fbe046716b527d",
+        "type": "inject",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Loop Baca Sensor (2 detik)",
+        "props": [],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 2,
+        "topic": "",
+        "x": 120,
+        "y": 200,
+        "wires": [
+            [
+                "f6304ecf15457db9"
+            ]
+        ]
+    },
+    {
+        "id": "f6304ecf15457db9",
+        "type": "function",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Sign Request (ALL PROPS)",
+        "func": "let crypto;\ntry { crypto = global.get('crypto'); } catch(e) {}\nif (!crypto) {\n  try { crypto = require('crypto'); } catch(e) {\n    node.status({fill:'red',shape:'ring',text:'crypto not available'});\n    return null;\n  }\n}\n\nconst client_id = 'pqwe4vjkhgfmtk83rw3g';\nconst secret = '995b3c24221842eeb95e19021e4a337b';\nconst deviceId = 'a3123bc679af114e15n304';\n\nlet access_token = flow.get('tuya_access_token');\nlet expire = flow.get('tuya_token_expire');\n\nif (!access_token || (expire && Date.now() > expire)) {\n  node.status({fill:'red',shape:'ring',text:'No token/expired'});\n  return null;\n}\n\nconst method = 'GET';\nconst urlPath = `/v2.0/cloud/thing/${deviceId}/shadow/properties`;\nconst t = Date.now().toString();\n\nconst stringToSign = method + '\\n' +\n  crypto.createHash('sha256').update('').digest('hex') + '\\n' +\n  '\\n' + urlPath;\n\nconst signStr = client_id + access_token + t + stringToSign;\nconst sign = crypto.createHmac('sha256', secret).update(signStr).digest('hex').toUpperCase();\n\nmsg.method = method;\nmsg.url = 'https://openapi-sg.iotbing.com' + urlPath;\nmsg.headers = { client_id, access_token, sign, t, sign_method: 'HMAC-SHA256' };\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 200,
+        "wires": [
+            [
+                "56dc4b3483d69909"
+            ]
+        ]
+    },
+    {
+        "id": "56dc4b3483d69909",
+        "type": "http request",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Get Sensor Properties",
+        "method": "use",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 640,
+        "y": 200,
+        "wires": [
+            [
+                "ca9279f0cf71a344",
+                "789515e2a70b988e"
+            ]
+        ]
+    },
+    {
+        "id": "789515e2a70b988e",
+        "type": "debug",
+        "z": "e1ef950d5d01c3d4",
+        "name": "RAW PROPS (cek code)",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload.result.properties",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 830,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "ca9279f0cf71a344",
+        "type": "function",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Extract Water Sensor",
+        "func": "const props = msg.payload?.result?.properties || [];\n\nfunction pickValue(candidates) {\n  for (const code of candidates) {\n    const found = props.find(p => p.code === code);\n    if (found && found.value !== undefined && found.value !== null) {\n      return { code, value: found.value };\n    }\n  }\n  return { code: null, value: null };\n}\n\nconst percentCands = [\n  'liquid_level_percent', 'level_percent', 'water_level_percent', 'level_percentage',\n  'percent', 'level_percent_ratio', 'liquid_percent'\n];\nconst depthCands = [\n  'liquid_depth', 'level_depth', 'water_depth', 'depth', 'distance',\n  'level_meter', 'liquid_level_depth'\n];\nconst statusCands = [\n  'liquid_level_state', 'level_state', 'water_level_state', 'level_status',\n  'status', 'liquid_state'\n];\n\nconst p = pickValue(percentCands);\nconst d = pickValue(depthCands);\nconst s = pickValue(statusCands);\n\nlet percent = (p.value !== null) ? Number(p.value) : null;\n\n// normalisasi kalau device kirim skala aneh (misal 560 jadi 56.0)\nif (Number.isFinite(percent) && percent > 1000) percent = percent / 10;\n\n// clamp\nif (!Number.isFinite(percent)) percent = 0;\npercent = Math.max(0, Math.min(100, percent));\n\n// =====================\n// FIX: BALIKKAN PERSEN\n// Jika sensor kamu kebalik:\n// kosong = 100, penuh = 0\n// Maka dibalik jadi:\n// kosong = 0, penuh = 100\n// =====================\n\n\n// safety clamp lagi\npercent = Math.max(0, Math.min(100, percent));\n\n// depth (optional)\nlet depth = (d.value !== null) ? Number(d.value) : null;\nif (Number.isFinite(depth)) {\n  if (depth > 100) depth = depth / 1000;\n  else if (depth > 10) depth = depth / 100;\n}\n\nlet status = (s.value !== null && s.value !== undefined) ? s.value : 'NO DATA';\n\n// =====================\n// MAPPING LEVEL 10..100\n// File kamu: /image/10.png, /image/20.png, ... /image/100.png\n// =====================\nlet level;\n\n// 0-10 => 10, 11-20 => 20, ..., 91-100 => 100\nif (percent <= 10) level = 10;\nelse level = Math.ceil(percent / 10) * 10;\n\n// safety\nif (level < 10) level = 10;\nif (level > 100) level = 100;\n\n// buat path image\nconst img = `/image/${level}.png`;\n\nmsg.payload = {\n  percent,     // angka asli dari sensor (0..100)\n  level,       // 10,20,...,100\n  img,         // \"/image/xx.png\"\n  depth_m: Number.isFinite(depth) ? depth : null,\n  status,\n  codes: {\n    percent: p.code,\n    depth: d.code,\n    status: s.code\n  }\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 200,
+        "wires": [
+            [
+                "8207ad56b87823fe",
+                "2472853716d43ca1",
+                "f_alarm_logic_safe_01"
+            ]
+        ]
+    },
+    {
+        "id": "2472853716d43ca1",
+        "type": "debug",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Extracted payload",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1100,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "8207ad56b87823fe",
+        "type": "function",
+        "z": "e1ef950d5d01c3d4",
+        "name": "to UI Depth",
+        "func": "const d = Number(msg.payload?.depth_m);\nmsg.payload = Number.isFinite(d) ? d : 0;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1130,
+        "y": 200,
+        "wires": [
+            [
+                "b2427d3a5db3759c"
+            ]
+        ]
+    },
+    {
+        "id": "b2427d3a5db3759c",
+        "type": "debug",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Extracted payload",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1320,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "17c639a75bf11b2d",
+        "type": "ui-template",
+        "z": "e1ef950d5d01c3d4",
+        "group": "5fba078d5d6da65d",
+        "page": "",
+        "ui": "",
+        "name": "",
+        "order": 0,
+        "width": "0",
+        "height": "0",
+        "head": "",
+        "format": "<template>\n  <div id=\"gwt-root\" class=\"wrap\">\n    <!-- TOPBAR -->\n    <div class=\"topbar\">\n      <div class=\"tb-left\">\n        <div class=\"tb-icon\">💧</div>\n        <div>\n          <div class=\"tb-title\">GWT MONITOR</div>\n          <div class=\"tb-sub\">GROUND WATER TANK</div>\n        </div>\n      </div>\n\n      <div class=\"tb-right\">\n        <div class=\"spill\" :class=\"'s-' + ui.levelKey\">\n          <div class=\"sdot\" :class=\"'d-' + ui.levelKey\"></div>\n          <span>{{ ui.pillText }}</span>\n        </div>\n        <div class=\"stamp\">{{ ui.time }}</div>\n      </div>\n    </div>\n\n    <!-- BODY -->\n    <div class=\"body\">\n      <!-- LEFT -->\n      <div class=\"metrics\">\n        <div class=\"slabel\">▸ LEVEL</div>\n\n        <div class=\"mc\">\n          <div class=\"mc-head\">\n            <div class=\"mc-k\">VOLUME AIR</div>\n            <div class=\"mc-chip\">L</div>\n          </div>\n\n          <div class=\"mc-val\">\n            <div class=\"mc-num\">{{ ui.volumeL }}</div>\n            <div class=\"mc-unit\">L</div>\n          </div>\n\n          <div class=\"tpill\" :class=\"ui.tagClass\">{{ ui.tagText }}</div>\n\n          <div class=\"mc-bar\">\n            <div class=\"mc-fill\" :class=\"'fill-' + ui.levelKey\" :style=\"{ width: ui.percent + '%' }\"></div>\n          </div>\n        </div>\n\n        <div class=\"slabel-status\">\n          <span class=\"sls-arrow\">▸</span>\n          <span class=\"sls-text\">STATUS</span>\n          <div class=\"sls-line\"></div>\n        </div>\n\n        <div class=\"sx-grid\">\n          <div class=\"sx-card\" :class=\"ui.levelKey === 'low' ? 'sx-alarming' : ''\">\n            <div class=\"sx-label\">STATUS</div>\n            <div class=\"sx-val\" :class=\"ui.statusClass\">{{ ui.statusText }}</div>\n            <div class=\"sx-dot\" :class=\"ui.statusClass\"></div>\n          </div>\n\n          <div class=\"sx-card\">\n            <div class=\"sx-label\">KAPASITAS</div>\n            <div class=\"sx-val-cap\" :class=\"ui.statusClass\">17K</div>\n            <div class=\"sx-sub\" :class=\"ui.statusClass\">LITER</div>\n          </div>\n\n          <div class=\"sx-card\" :class=\"ui.alarmText === 'ALARM' ? 'sx-alarming' : ''\">\n            <div class=\"sx-label\">ALARM</div>\n            <div class=\"sx-val\" :class=\"ui.alarmClass\">{{ ui.alarmText }}</div>\n            <div class=\"sx-dot\" :class=\"ui.alarmClass\"></div>\n          </div>\n        </div>\n\n        <div class=\"sx-durasi\">\n          <div class=\"sxd-left\">\n            <div class=\"sxd-label\">DURASI</div>\n            <div class=\"sxd-row\">\n              <span class=\"sxd-num\">{{ ui.durMin }}</span>\n              <span class=\"sxd-unit\">mnt</span>\n            </div>\n          </div>\n          <div class=\"sxd-sep\"></div>\n          <div class=\"sxd-badge\" :class=\"ui.statusClass\">{{ ui.statusText }}</div>\n        </div>\n\n        <div class=\"sx-action\" :class=\"'sxa-' + ui.levelKey\">\n          <div class=\"sxa-text\">{{ ui.actionText }}</div>\n        </div>\n\n        <button class=\"sbtn\" @click.stop=\"toggleSound()\">\n          🔕 SOUND OFF\n        </button>\n      </div>\n\n      <!-- RIGHT -->\n      <div class=\"right-panel\">\n        <div class=\"img-area\">\n          <div class=\"amb\" :class=\"'c-' + ui.levelKey\"></div>\n          <div class=\"ring\"></div>\n          <div class=\"ring2\"></div>\n          <div class=\"fx-scan\"></div>\n          <div class=\"alarm-ov\" :class=\"ui.ovClass\"></div>\n\n          <div class=\"corn tl\"></div>\n          <div class=\"corn tr\"></div>\n          <div class=\"corn bl\"></div>\n          <div class=\"corn br\"></div>\n\n          <img class=\"gwt-img\" :src=\"ui.img\" alt=\"GWT\" />\n        </div>\n      </div>\n    </div>\n\n    <audio ref=\"alarm\" src=\"/sounds/soundair.mp4\" preload=\"auto\" playsinline></audio>\n  </div>\n</template>\n\n<script>\n  export default {\n  data() {\n    return {\n      soundMuted: false,\n      _alarmHandler: null,\n      statusStart: Date.now(),\n      lastLevelKey: \"medium\",\n      ui: {\n        percent: 0,\n        img: \"/image/10.png\",\n        levelKey: \"medium\",\n        pillText: \"NO DATA\",\n        time: \"—\",\n        volumeL: \"0\",\n        tagText: \"NO DATA\",\n        tagClass: \"dim\",\n        statusText: \"MEDIUM\",\n        statusClass: \"warn\",\n        alarmText: \"OK\",\n        alarmClass: \"ok\",\n        ovClass: \"\",\n        actionText: \"Menunggu data…\",\n        durMin: 0\n      }\n    };\n  },\n\n  mounted() {\n    setInterval(() => {\n      this.ui.durMin = Math.round((Date.now() - this.statusStart) / 60000);\n    }, 5000);\n  },\n\n  watch: {\n    msg: {\n      deep: true,\n      handler(v) {\n        if (!v || !v.payload) return;\n\n        const data = v.payload;\n        const pct = Number(data.percent);\n        if (!Number.isFinite(pct)) return;\n\n        const now = new Date().toLocaleTimeString(\"id-ID\");\n        const percent = Math.max(0, Math.min(100, Math.round(pct)));\n\n        // ── LEVEL RANGES ──\n        // 0–35%   = LOW    → merah\n        // 36–70%  = MEDIUM → kuning\n        // 71–100% = HIGH   → hijau\n        const isLow    = percent <= 35;\n        const isHigh   = percent >= 71;\n        const isMedium = !isLow && !isHigh;\n        const levelKey = isLow ? \"low\" : isHigh ? \"high\" : \"medium\";\n\n        // Alarm aktif hanya saat ≤20%\n        const alarmActive = !!data.alarmLow || percent <= 20;\n\n        if (levelKey !== this.lastLevelKey) {\n          this.lastLevelKey = levelKey;\n          this.statusStart  = Date.now();\n          this.ui.durMin    = 0;\n        }\n\n        const vol = Math.round((percent / 100) * 17010);\n        const img =\n          typeof data.img === \"string\" && data.img.startsWith(\"/\")\n            ? data.img\n            : \"/image/10.png\";\n\n        this.ui = {\n          ...this.ui,\n          percent,\n          img,\n          levelKey,\n          pillText:    isLow ? \"LOW\"     : isHigh ? \"HIGH\"   : \"MEDIUM\",\n          time:        now,\n          volumeL:     vol.toLocaleString(\"id-ID\"),\n          tagText:     isLow ? \"KRITIS\"  : isHigh ? \"TINGGI\" : \"MEDIUM\",\n          tagClass:    isLow ? \"bad\"     : isHigh ? \"ok\"     : \"warn\",\n          statusText:  isLow ? \"LOW\"     : isHigh ? \"HIGH\"   : \"MEDIUM\",\n          statusClass: isLow ? \"bad\"     : isHigh ? \"ok\"     : \"warn\",\n          alarmText:   alarmActive ? \"ALARM\" : \"OK\",\n          alarmClass:  alarmActive ? \"bad\"   : \"ok\",\n          ovClass:     isLow ? \"low\" : isHigh ? \"high\" : \"medium\",\n          actionText:  isLow  ? \"⚠ Nyalakan Pompa!\"\n                     : isHigh ? \"⛔ Matikan Pompa!\"\n                     : \"ℹ Monitor level air.\"\n        };\n\n        // Bunyi alarm 2x saat lowEdge (masuk kondisi ≤20%)\n        if (!this.soundMuted && !!data.lowEdge) {\n          this.playAlarm2x();\n        }\n\n        // Stop alarm saat keluar dari kondisi ≤20%\n        if (!data.alarmLow && percent > 20) {\n          this.stopAlarm();\n        }\n      }\n    }\n  },\n\n  methods: {\n    toggleSound() {\n      this.stopAlarm();\n    },\n\n    playAlarm2x() {\n      const a = this.$refs.alarm;\n      if (!a || this.soundMuted) return;\n\n      if (this._alarmHandler) {\n        a.removeEventListener(\"ended\", this._alarmHandler);\n        this._alarmHandler = null;\n      }\n\n      let count = 0;\n\n      const playOnce = () => {\n        a.currentTime = 0;\n        a.play().catch(() => {});\n      };\n\n      this._alarmHandler = () => {\n        count++;\n        if (count >= 2) {\n          a.removeEventListener(\"ended\", this._alarmHandler);\n          this._alarmHandler = null;\n        } else {\n          playOnce();\n        }\n      };\n\n      a.addEventListener(\"ended\", this._alarmHandler);\n      playOnce();\n    },\n\n    stopAlarm() {\n      const a = this.$refs.alarm;\n      if (!a) return;\n      if (this._alarmHandler) {\n        a.removeEventListener(\"ended\", this._alarmHandler);\n        this._alarmHandler = null;\n      }\n      a.pause();\n      a.currentTime = 0;\n    }\n  }\n};\n</script>\n\n<style>\n  @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@500;700;900&display=swap');\n\n  #gwt-root,\n  #gwt-root * {\n    box-sizing: border-box;\n  }\n\n  #gwt-root {\n    --bg: #070b14;\n    --panel: #090e1a;\n    --border: rgba(22, 32, 64, 1);\n    --border-l: rgba(255, 255, 255, 0.07);\n    --green: #00ff88;\n    --gdim: #00c468;\n    --red: #ff3b3b;\n    --amber: #ffb300;\n    --cyan: #00e5ff;\n    --txt: #9ecfb8;\n    --muted: rgba(158, 207, 184, 0.45);\n    --fh: 'Rajdhani', sans-serif;\n    --fm: 'Share Tech Mono', monospace;\n\n    width: 100%;\n    height: 100%;\n    background: var(--bg);\n    color: var(--txt);\n    font-family: var(--fh);\n    overflow: hidden;\n    display: grid;\n    grid-template-rows: 40px 1fr;\n    position: relative;\n  }\n\n  #gwt-root::before {\n    content: '';\n    position: absolute;\n    inset: 0;\n    z-index: 0;\n    pointer-events: none;\n    background-image:\n      linear-gradient(rgba(0, 180, 255, 0.018) 1px, transparent 1px),\n      linear-gradient(90deg, rgba(0, 180, 255, 0.018) 1px, transparent 1px);\n    background-size: 32px 32px;\n  }\n\n  #gwt-root::after {\n    content: '';\n    position: absolute;\n    top: 0;\n    left: 0;\n    right: 0;\n    height: 2px;\n    z-index: 10;\n    pointer-events: none;\n    background: linear-gradient(90deg, var(--green), rgba(0, 255, 136, 0.12) 55%, transparent);\n  }\n\n  /* ── TOPBAR ── */\n  #gwt-root .topbar {\n    position: relative;\n    z-index: 5;\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    padding: 0 14px;\n    background: rgba(0, 0, 0, 0.3);\n    border-bottom: 1px solid var(--border);\n    min-width: 0;\n  }\n\n  #gwt-root .tb-left {\n    display: flex;\n    align-items: center;\n    gap: 8px;\n    min-width: 0;\n  }\n\n  #gwt-root .tb-icon {\n    width: 26px;\n    height: 26px;\n    border-radius: 4px;\n    background: rgba(0, 229, 255, 0.07);\n    border: 1px solid rgba(0, 229, 255, 0.25);\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    font-size: 13px;\n    box-shadow: 0 0 10px rgba(0, 229, 255, 0.2);\n    flex: 0 0 auto;\n  }\n\n  #gwt-root .tb-title {\n    font-family: 'Orbitron', sans-serif;\n    font-size: 12px;\n    font-weight: 700;\n    color: #fff;\n    letter-spacing: 2px;\n    text-shadow: 0 0 7px var(--cyan);\n    line-height: 1.1;\n  }\n\n  #gwt-root .tb-sub {\n    font-size: 8px;\n    color: var(--muted);\n    font-family: var(--fm);\n    letter-spacing: 1.5px;\n    line-height: 1.1;\n  }\n\n  #gwt-root .tb-right {\n    display: flex;\n    align-items: center;\n    justify-content: flex-end;\n    gap: 8px;\n    min-width: 0;\n    flex: 0 1 auto;\n  }\n\n  #gwt-root .spill {\n    display: flex;\n    align-items: center;\n    gap: 4px;\n    padding: 4px 10px;\n    border: 1px solid;\n    border-radius: 2px;\n    font-size: 7px;\n    font-weight: 700;\n    font-family: var(--fm);\n    letter-spacing: 0.9px;\n    white-space: nowrap;\n    flex: 0 1 auto;\n  }\n\n  #gwt-root .sdot {\n    width: 5px;\n    height: 5px;\n    border-radius: 50%;\n    flex: 0 0 auto;\n  }\n\n  #gwt-root .s-low {\n    color: var(--red);\n    border-color: rgba(255, 59, 59, .28);\n    background: rgba(255, 59, 59, .07);\n  }\n\n  #gwt-root .s-medium {\n    color: var(--amber);\n    border-color: rgba(255, 179, 0, .28);\n    background: rgba(255, 179, 0, .07);\n  }\n\n  #gwt-root .s-high {\n    color: var(--green);\n    border-color: rgba(0, 255, 136, .28);\n    background: rgba(0, 255, 136, .07);\n  }\n\n  #gwt-root .s-normal {\n    color: var(--green);\n    border-color: rgba(0, 255, 136, .28);\n    background: rgba(0, 255, 136, .07);\n  }\n\n  #gwt-root .d-low {\n    background: var(--red);\n    animation: blink 1s ease-in-out infinite;\n  }\n\n  #gwt-root .d-medium {\n    background: var(--amber);\n    animation: blink 1.5s ease-in-out infinite;\n  }\n\n  #gwt-root .d-high {\n    background: var(--green);\n  }\n\n  #gwt-root .d-normal {\n    background: var(--green);\n  }\n\n  #gwt-root .stamp {\n    font-size: 8px;\n    color: var(--muted);\n    font-family: var(--fm);\n    padding: 4px 8px;\n    border: 1px solid var(--border);\n    background: rgba(0, 0, 0, .25);\n    white-space: nowrap;\n    flex: 0 0 auto;\n  }\n\n  @keyframes blink {\n\n    0%,\n    100% {\n      opacity: 1\n    }\n\n    50% {\n      opacity: .25\n    }\n  }\n\n  /* ── BODY LAYOUT ── */\n  #gwt-root .body {\n    position: relative;\n    z-index: 1;\n    display: grid;\n    grid-template-columns: 220px minmax(0, 1fr);\n    min-height: 0;\n    overflow: hidden;\n  }\n\n  /* ── LEFT METRICS ── */\n  #gwt-root .metrics {\n    padding: 6px 8px;\n    display: flex;\n    flex-direction: column;\n    gap: 3px;\n    border-right: 1px solid var(--border);\n    overflow: hidden;\n    min-height: 0;\n  }\n\n  #gwt-root .metrics>* {\n    flex-shrink: 0;\n  }\n\n  #gwt-root .slabel {\n    font-size: 8px;\n    font-weight: 700;\n    letter-spacing: 1.5px;\n    color: var(--gdim);\n    font-family: 'Orbitron', sans-serif;\n    padding: 1px 0;\n    display: flex;\n    align-items: center;\n    gap: 5px;\n  }\n\n  #gwt-root .slabel::after {\n    content: '';\n    flex: 1;\n    height: 1px;\n    background: var(--border);\n  }\n\n  #gwt-root .mc {\n    border: 1px solid var(--border);\n    background: rgba(0, 0, 0, .28);\n    padding: 5px 8px;\n    position: relative;\n    min-height: 0;\n  }\n\n  #gwt-root .mc::before {\n    content: '';\n    position: absolute;\n    top: 0;\n    left: 0;\n    right: 0;\n    height: 1px;\n    background: linear-gradient(90deg, var(--cyan), transparent);\n  }\n\n  #gwt-root .mc-head {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n  }\n\n  #gwt-root .mc-k {\n    font-size: 8px;\n    font-weight: 600;\n    color: var(--muted);\n    font-family: var(--fm);\n    letter-spacing: 1px;\n  }\n\n  #gwt-root .mc-chip {\n    font-size: 8px;\n    font-weight: 700;\n    padding: 1px 6px;\n    border: 1px solid var(--border);\n    background: rgba(0, 0, 0, .3);\n    font-family: var(--fm);\n  }\n\n  #gwt-root .mc-val {\n    margin-top: 2px;\n    display: flex;\n    align-items: baseline;\n    gap: 4px;\n  }\n\n  #gwt-root .mc-num {\n    font-family: 'Orbitron', sans-serif;\n    font-size: 18px;\n    font-weight: 700;\n    color: #fff;\n    line-height: 1;\n    text-shadow: 0 0 10px var(--cyan);\n  }\n\n  #gwt-root .mc-unit {\n    font-size: 11px;\n    color: var(--muted);\n  }\n\n  #gwt-root .tpill {\n    margin-top: 2px;\n    padding: 1px 6px;\n    border: 1px solid;\n    font-size: 8px;\n    font-weight: 700;\n    font-family: var(--fm);\n    display: inline-flex;\n    letter-spacing: 1px;\n  }\n\n  #gwt-root .mc-bar {\n    margin-top: 3px;\n    height: 4px;\n    background: rgba(0, 0, 0, .5);\n    border: 1px solid var(--border);\n    overflow: hidden;\n  }\n\n  #gwt-root .mc-fill {\n    height: 100%;\n    transition: width .6s ease;\n  }\n\n  #gwt-root .fill-low {\n    background: linear-gradient(90deg, #cc0000, var(--red));\n    box-shadow: 0 0 5px rgba(255, 59, 59, .6);\n  }\n\n  #gwt-root .fill-medium {\n    background: linear-gradient(90deg, #cc8800, var(--amber));\n    box-shadow: 0 0 5px rgba(255, 179, 0, .5);\n  }\n\n  #gwt-root .fill-high {\n    background: linear-gradient(90deg, var(--gdim), var(--green));\n    box-shadow: 0 0 5px rgba(0, 255, 136, .5);\n  }\n\n  #gwt-root .fill-normal {\n    background: linear-gradient(90deg, var(--gdim), var(--green));\n    box-shadow: 0 0 5px rgba(0, 255, 136, .5);\n  }\n\n  #gwt-root .tpill.ok {\n    color: var(--green);\n    border-color: rgba(0, 255, 136, .3);\n    background: rgba(0, 255, 136, .06);\n  }\n\n  #gwt-root .tpill.warn {\n    color: var(--amber);\n    border-color: rgba(255, 179, 0, .3);\n    background: rgba(255, 179, 0, .06);\n  }\n\n  #gwt-root .tpill.bad {\n    color: var(--red);\n    border-color: rgba(255, 59, 59, .3);\n    background: rgba(255, 59, 59, .06);\n  }\n\n  #gwt-root .tpill.dim {\n    color: var(--muted);\n    border-color: var(--border-l);\n    background: transparent;\n  }\n\n  /* ── STATUS LABEL ── */\n  #gwt-root .slabel-status {\n    font-size: 8px;\n    font-weight: 700;\n    letter-spacing: 1.5px;\n    color: var(--gdim);\n    font-family: 'Orbitron', sans-serif;\n    padding: 1px 0;\n    display: flex;\n    align-items: center;\n    gap: 5px;\n    min-width: 0;\n    width: 100%;\n    overflow: hidden;\n  }\n\n  #gwt-root .sls-arrow {\n    flex-shrink: 0;\n  }\n\n  #gwt-root .sls-text {\n    flex-shrink: 0;\n    white-space: nowrap;\n  }\n\n  #gwt-root .sls-line {\n    flex: 1 1 0;\n    min-width: 0;\n    height: 1px;\n    background: var(--border);\n  }\n\n  /* ── SX GRID ── */\n  #gwt-root .sx-grid {\n    display: grid;\n    grid-template-columns: 1fr 1.2fr 1fr;\n    /* kolom tengah sedikit lebih lebar */\n    gap: 4px;\n  }\n\n  #gwt-root .sx-card {\n    position: relative;\n    padding: 6px 7px 5px;\n    border: 1px solid rgba(255, 255, 255, .07);\n    background: rgba(4, 10, 22, .9);\n    display: flex;\n    flex-direction: column;\n    gap: 3px;\n    overflow: hidden;\n    transition: border-color .3s;\n    min-width: 0;\n  }\n\n  #gwt-root .sx-card::before {\n    content: '';\n    position: absolute;\n    top: 0;\n    left: 0;\n    right: 0;\n    height: 1px;\n    background: linear-gradient(90deg, rgba(0, 229, 255, .2), transparent);\n  }\n\n  #gwt-root .sx-alarming {\n    border-color: rgba(255, 59, 59, .28) !important;\n    animation: sx-alarm-pulse 1.2s ease-in-out infinite;\n  }\n\n  @keyframes sx-alarm-pulse {\n\n    0%,\n    100% {\n      box-shadow: none\n    }\n\n    50% {\n      box-shadow: inset 0 0 12px rgba(255, 59, 59, .1)\n    }\n  }\n\n  #gwt-root .sx-label {\n    font-size: 7px;\n    font-family: var(--fm);\n    letter-spacing: 2px;\n    color: rgba(158, 207, 184, .35);\n    text-transform: uppercase;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n  }\n\n  #gwt-root .sx-val {\n    font-family: 'Orbitron', sans-serif;\n    font-size: 11px;\n    font-weight: 900;\n    line-height: 1;\n    letter-spacing: .5px;\n    white-space: nowrap;\n    transition: color .3s, text-shadow .3s;\n  }\n\n  #gwt-root .sx-val.ok {\n    color: var(--green);\n    text-shadow: 0 0 8px rgba(0, 255, 136, .5);\n  }\n\n  #gwt-root .sx-val.bad {\n    color: var(--red);\n    text-shadow: 0 0 10px rgba(255, 59, 59, .7);\n    animation: sx-bad 1s ease-in-out infinite;\n  }\n\n  #gwt-root .sx-val.warn {\n    color: var(--amber);\n    text-shadow: 0 0 10px rgba(255, 179, 0, .65);\n    animation: sx-warn 1.4s ease-in-out infinite;\n  }\n\n  @keyframes sx-bad {\n\n    0%,\n    100% {\n      opacity: 1\n    }\n\n    50% {\n      opacity: .5\n    }\n  }\n\n  @keyframes sx-warn {\n\n    0%,\n    100% {\n      opacity: 1\n    }\n\n    50% {\n      opacity: .6\n    }\n  }\n\n  /* ── KAPASITAS VALUE — baru, mengganti sx-val-dim ── */\n  #gwt-root .sx-val-cap {\n    font-family: 'Orbitron', sans-serif;\n    font-size: 11px;\n    font-weight: 900;\n    line-height: 1;\n    white-space: nowrap;\n    transition: color .3s, text-shadow .3s;\n    /* default (no data) */\n    color: rgba(255, 255, 255, .45);\n  }\n\n  #gwt-root .sx-val-cap.ok {\n    color: var(--green);\n    text-shadow: 0 0 8px rgba(0, 255, 136, .5);\n  }\n\n  #gwt-root .sx-val-cap.warn {\n    color: var(--amber);\n    text-shadow: 0 0 10px rgba(255, 179, 0, .65);\n    animation: sx-warn 1.4s ease-in-out infinite;\n  }\n\n  #gwt-root .sx-val-cap.bad {\n    color: var(--red);\n    text-shadow: 0 0 10px rgba(255, 59, 59, .7);\n    animation: sx-bad 1s ease-in-out infinite;\n  }\n\n  #gwt-root .sx-sub {\n    font-size: 6px;\n    font-family: var(--fm);\n    letter-spacing: 2px;\n    margin-top: -3px;\n    white-space: nowrap;\n    transition: color .3s;\n    /* default */\n    color: rgba(255, 255, 255, .15);\n  }\n\n  #gwt-root .sx-sub.ok {\n    color: rgba(0, 255, 136, .5);\n  }\n\n  #gwt-root .sx-sub.warn {\n    color: rgba(255, 179, 0, .5);\n  }\n\n  #gwt-root .sx-sub.bad {\n    color: rgba(255, 59, 59, .5);\n  }\n\n  #gwt-root .sx-dot {\n    width: 5px;\n    height: 5px;\n    border-radius: 50%;\n    flex-shrink: 0;\n  }\n\n  #gwt-root .sx-dot.ok {\n    background: var(--green);\n    box-shadow: 0 0 5px rgba(0, 255, 136, .7);\n  }\n\n  #gwt-root .sx-dot.bad {\n    background: var(--red);\n    box-shadow: 0 0 6px rgba(255, 59, 59, .9);\n    animation: blink 1s ease-in-out infinite;\n  }\n\n  #gwt-root .sx-dot.warn {\n    background: var(--amber);\n    box-shadow: 0 0 5px rgba(255, 179, 0, .8);\n    animation: blink 1.4s ease-in-out infinite;\n  }\n\n  /* ── DURASI ── */\n  #gwt-root .sx-durasi {\n    display: flex;\n    align-items: center;\n    gap: 8px;\n    padding: 5px 10px;\n    border: 1px solid rgba(255, 255, 255, .07);\n    background: rgba(4, 10, 22, .9);\n    position: relative;\n    overflow: hidden;\n  }\n\n  #gwt-root .sx-durasi::before {\n    content: '';\n    position: absolute;\n    left: 0;\n    top: 20%;\n    bottom: 20%;\n    width: 1.5px;\n    background: rgba(0, 229, 255, .4);\n    border-radius: 2px;\n  }\n\n  #gwt-root .sxd-left {\n    display: flex;\n    flex-direction: column;\n    gap: 2px;\n    flex: 1;\n    min-width: 0;\n  }\n\n  #gwt-root .sxd-label {\n    font-size: 7px;\n    font-family: var(--fm);\n    letter-spacing: 2px;\n    color: rgba(158, 207, 184, .35);\n  }\n\n  #gwt-root .sxd-row {\n    display: flex;\n    align-items: baseline;\n    gap: 4px;\n  }\n\n  #gwt-root .sxd-num {\n    font-family: 'Orbitron', sans-serif;\n    font-size: 16px;\n    font-weight: 900;\n    color: #fff;\n    line-height: 1;\n    text-shadow: 0 0 12px rgba(0, 229, 255, .2);\n  }\n\n  #gwt-root .sxd-unit {\n    font-size: 8px;\n    font-family: var(--fm);\n    color: rgba(158, 207, 184, .4);\n  }\n\n  #gwt-root .sxd-sep {\n    width: 1px;\n    height: 22px;\n    background: rgba(255, 255, 255, .07);\n    flex-shrink: 0;\n  }\n\n  #gwt-root .sxd-badge {\n    font-family: 'Orbitron', sans-serif;\n    font-size: 8px;\n    font-weight: 700;\n    letter-spacing: 1.5px;\n    padding: 4px 8px;\n    border: 1px solid;\n    flex-shrink: 0;\n    transition: all .3s;\n  }\n\n  #gwt-root .sxd-badge.ok {\n    color: var(--green);\n    border-color: rgba(0, 255, 136, .22);\n    background: rgba(0, 255, 136, .05);\n  }\n\n  #gwt-root .sxd-badge.bad {\n    color: var(--red);\n    border-color: rgba(255, 59, 59, .28);\n    background: rgba(255, 59, 59, .06);\n    animation: sx-bad 1s ease-in-out infinite;\n  }\n\n  #gwt-root .sxd-badge.warn {\n    color: var(--amber);\n    border-color: rgba(255, 179, 0, .28);\n    background: rgba(255, 179, 0, .06);\n    animation: sx-warn 1.4s ease-in-out infinite;\n  }\n\n  /* ── ACTION BAR ── */\n  #gwt-root .sx-action {\n    padding: 5px 12px;\n    border: 1px solid rgba(255, 255, 255, .07);\n    background: rgba(4, 10, 22, .9);\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    min-height: 28px;\n    position: relative;\n    overflow: hidden;\n  }\n\n  #gwt-root .sx-action::after {\n    content: '';\n    position: absolute;\n    bottom: 0;\n    left: 15%;\n    right: 15%;\n    height: 1px;\n    background: rgba(0, 229, 255, .1);\n  }\n\n  #gwt-root .sxa-text {\n    font-family: var(--fm);\n    font-size: 9.5px;\n    font-weight: 700;\n    letter-spacing: .8px;\n    text-align: center;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n    transition: color .3s;\n  }\n\n  #gwt-root .sxa-normal .sxa-text {\n    color: rgba(158, 207, 184, .7);\n  }\n\n  #gwt-root .sxa-medium .sxa-text {\n    color: var(--amber);\n    text-shadow: 0 0 8px rgba(255, 179, 0, .4);\n  }\n\n  #gwt-root .sxa-low .sxa-text {\n    color: var(--red);\n    text-shadow: 0 0 8px rgba(255, 59, 59, .4);\n  }\n\n  #gwt-root .sxa-high .sxa-text {\n    color: var(--green);\n    text-shadow: 0 0 8px rgba(0, 255, 136, .4);\n  }\n\n  /* ── SOUND BUTTON ── */\n  #gwt-root .sbtn {\n    padding: 5px 8px;\n    cursor: pointer;\n    font-family: var(--fm);\n    font-size: 10px;\n    font-weight: 700;\n    transition: all .2s;\n    border: 1px solid rgba(255, 59, 59, .3);\n    background: rgba(255, 59, 59, .08);\n    color: #ff9090;\n    text-align: center;\n    border-radius: 2px;\n    min-height: 28px;\n  }\n\n  /* ── RIGHT PANEL ── */\n  #gwt-root .right-panel {\n    min-height: 0;\n    padding: 8px 10px 8px 12px;\n    overflow: hidden;\n    /* Hapus posisi relatif agar tidak ada remnant L */\n    position: relative;\n  }\n\n  #gwt-root .img-area {\n    position: relative;\n    width: 100%;\n    height: 100%;\n    min-height: 0;\n    overflow: hidden;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    background: linear-gradient(160deg, #081a10 0%, #060c10 50%, #050810 100%);\n  }\n\n  #gwt-root .img-area::before {\n    content: '';\n    position: absolute;\n    inset: 0;\n    z-index: 0;\n    pointer-events: none;\n    background:\n      repeating-linear-gradient(0deg, transparent, transparent 18px, rgba(0, 229, 255, .018) 18px, rgba(0, 229, 255, .018) 19px),\n      repeating-linear-gradient(90deg, transparent, transparent 24px, rgba(0, 229, 255, .012) 24px, rgba(0, 229, 255, .012) 25px);\n  }\n\n  #gwt-root .img-area::after {\n    content: '';\n    position: absolute;\n    bottom: -20px;\n    left: 50%;\n    transform: translateX(-50%);\n    width: 60%;\n    height: 60px;\n    border-radius: 50%;\n    background: rgba(0, 229, 255, .1);\n    filter: blur(16px);\n    pointer-events: none;\n    z-index: 1;\n  }\n\n  #gwt-root .gwt-img {\n    position: absolute;\n    z-index: 2;\n    inset: 0;\n    width: 100%;\n    height: 100%;\n    object-fit: contain;\n    padding: 10px;\n    filter: drop-shadow(0 0 30px rgba(0, 180, 255, .3)) drop-shadow(0 10px 35px rgba(0, 0, 0, .95));\n    animation: float 5s ease-in-out infinite;\n  }\n\n  @keyframes float {\n\n    0%,\n    100% {\n      transform: translateY(0)\n    }\n\n    50% {\n      transform: translateY(-7px)\n    }\n  }\n\n  #gwt-root .amb {\n    position: absolute;\n    bottom: -30px;\n    left: 50%;\n    transform: translateX(-50%);\n    width: 70%;\n    height: 80px;\n    border-radius: 50%;\n    pointer-events: none;\n    z-index: 1;\n    filter: blur(18px);\n  }\n\n  #gwt-root .amb.c-low {\n    background: rgba(255, 59, 59, .22);\n  }\n\n  #gwt-root .amb.c-medium {\n    background: rgba(255, 179, 0, .18);\n  }\n\n  #gwt-root .amb.c-high {\n    background: rgba(0, 255, 136, .18);\n  }\n\n  #gwt-root .amb.c-normal {\n    background: rgba(0, 255, 136, .14);\n  }\n\n  #gwt-root .ring {\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n    z-index: 1;\n    background: repeating-linear-gradient(0deg, transparent, transparent 18px, rgba(0, 229, 255, .022) 18px, rgba(0, 229, 255, .022) 19px);\n  }\n\n  #gwt-root .ring2 {\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n    z-index: 1;\n    background: repeating-linear-gradient(90deg, transparent, transparent 24px, rgba(0, 255, 136, .015) 24px, rgba(0, 255, 136, .015) 25px);\n  }\n\n  #gwt-root .fx-scan {\n    position: absolute;\n    inset: 0;\n    z-index: 3;\n    pointer-events: none;\n    background: linear-gradient(to bottom, transparent 0%, rgba(0, 229, 255, .05) 48%, rgba(0, 229, 255, .08) 50%, rgba(0, 229, 255, .05) 52%, transparent 100%);\n    animation: scan 5s linear infinite;\n  }\n\n  @keyframes scan {\n    0% {\n      transform: translateY(-100%)\n    }\n\n    100% {\n      transform: translateY(100%)\n    }\n  }\n\n  /* ── ALARM OVERLAY & CORNERS ── */\n  #gwt-root .alarm-ov {\n    position: absolute;\n    inset: 0;\n    z-index: 4;\n    pointer-events: none;\n    border: 2px solid transparent;\n    transition: border-color .4s;\n  }\n\n  #gwt-root .alarm-ov.low {\n    border-color: rgba(255, 59, 59, .65);\n    animation: br 1.1s ease-in-out infinite;\n  }\n\n  #gwt-root .alarm-ov.medium {\n    border-color: rgba(255, 179, 0, .65);\n    animation: bm 1.4s ease-in-out infinite;\n  }\n\n  #gwt-root .alarm-ov.high {\n    border-color: rgba(0, 255, 136, .65);\n    animation: bh 2s ease-in-out infinite;\n  }\n\n  @keyframes br {\n\n    0%,\n    100% {\n      box-shadow: inset 0 0 0 0 rgba(255, 59, 59, 0)\n    }\n\n    50% {\n      box-shadow: inset 0 0 28px 6px rgba(255, 59, 59, .22)\n    }\n  }\n\n  @keyframes bm {\n\n    0%,\n    100% {\n      box-shadow: inset 0 0 0 0 rgba(255, 179, 0, 0)\n    }\n\n    50% {\n      box-shadow: inset 0 0 28px 6px rgba(255, 179, 0, .18)\n    }\n  }\n\n  @keyframes bh {\n\n    0%,\n    100% {\n      box-shadow: inset 0 0 0 0 rgba(0, 255, 136, 0)\n    }\n\n    50% {\n      box-shadow: inset 0 0 28px 6px rgba(0, 255, 136, .15)\n    }\n  }\n\n  #gwt-root .corn {\n    position: absolute;\n    width: 18px;\n    height: 18px;\n    border-style: solid;\n    pointer-events: none;\n    z-index: 5;\n    transition: border-color .4s;\n  }\n\n  #gwt-root .corn.tl {\n    top: 12px;\n    left: 12px;\n    border-width: 3px 0 0 3px;\n  }\n\n  #gwt-root .corn.tr {\n    top: 12px;\n    right: 12px;\n    border-width: 3px 3px 0 0;\n  }\n\n  #gwt-root .corn.bl {\n    bottom: 12px;\n    left: 12px;\n    border-width: 0 0 3px 3px;\n  }\n\n  #gwt-root .corn.br {\n    bottom: 12px;\n    right: 12px;\n    border-width: 0 3px 3px 0;\n  }\n\n  /* Warna sudut (corner) ikut level */\n  #gwt-root .alarm-ov.low~.corn {\n    border-color: rgba(255, 59, 59, .8);\n  }\n\n  #gwt-root .alarm-ov.medium~.corn {\n    border-color: rgba(255, 179, 0, .8);\n  }\n\n  #gwt-root .alarm-ov.high~.corn {\n    border-color: rgba(0, 255, 136, .8);\n  }\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1520,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f_alarm_logic_safe_01",
+        "type": "function",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Alarm Logic (low<20, high>90) [SAFE]",
+        "func": "// pastikan payload object\nif (!msg.payload || typeof msg.payload !== 'object') return null;\n\nconst p = Number(msg.payload.percent);\nif (!Number.isFinite(p)) return null;\n\n// kondisi\nconst low  = p <= 20;\nconst high = p >= 90;\n\n// anti-spam edge\nconst prevLow  = context.get('prevLow')  || false;\nconst prevHigh = context.get('prevHigh') || false;\n\nconst lowEdge  = low  && !prevLow;\nconst highEdge = high && !prevHigh;\n\ncontext.set('prevLow', low);\ncontext.set('prevHigh', high);\n\n// flags realtime untuk UI\nmsg.payload.alarmLow  = low;\nmsg.payload.alarmHigh = high;\n\n// edge untuk notif\nmsg.payload.lowEdge  = lowEdge;\nmsg.payload.highEdge = highEdge;\n\n// text untuk UI\nmsg.payload.alarmText =\n  low  ? `ALARM: AIR RENDAH (${p}%)` :\n  high ? `INFO: AIR TINGGI (${p}%)` :\n         `NORMAL (${p}%)`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1230,
+        "y": 260,
+        "wires": [
+            [
+                "f_notif_high_edge_safe_01",
+                "f_notif_low_edge_safe_01",
+                "17c639a75bf11b2d"
+            ]
+        ]
+    },
+    {
+        "id": "f_notif_high_edge_safe_01",
+        "type": "function",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Notif High Edge (>90%) [SAFE]",
+        "func": "if (msg.payload?.highEdge) {\n  msg.payload = `INFO: AIR TINGGI (${msg.payload.percent}%)`;\n  return msg;\n}\nreturn null;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1550,
+        "y": 200,
+        "wires": [
+            [
+                "ui_notification_gwt_safe_01"
+            ]
+        ]
+    },
+    {
+        "id": "ui_notification_gwt_safe_01",
+        "type": "ui-notification",
+        "z": "e1ef950d5d01c3d4",
+        "ui": "7a854e4c9533f08f",
+        "position": "top right",
+        "colorDefault": false,
+        "color": "#000000",
+        "displayTime": "5",
+        "showCountdown": true,
+        "outputs": 0,
+        "allowDismiss": false,
+        "dismissText": "",
+        "allowConfirm": false,
+        "confirmText": "",
+        "raw": false,
+        "className": "",
+        "name": "GWT Notification [SAFE]",
+        "x": 1910,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "f_notif_low_edge_safe_01",
+        "type": "function",
+        "z": "e1ef950d5d01c3d4",
+        "name": "Notif Low Edge (<20%) [SAFE]",
+        "func": "if (msg.payload?.lowEdge) {\n  return msg;\n}\nreturn null;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1530,
+        "y": 320,
+        "wires": [
+            [
+                "ui_notification_gwt_safe_01"
+            ]
+        ]
+    },
+    {
+        "id": "d02f0b73.f777d8",
+        "type": "tuya-smart-device-generic",
+        "z": "2756154a1494e110",
+        "name": "",
+        "eventMode": "event-both",
+        "logLevel": "log-level-debug",
+        "x": 880,
+        "y": 1340,
+        "wires": [
+            [
+                "33e4c898.376958",
+                "a9e1012c89f03b13"
+            ]
+        ]
+    },
+    {
+        "id": "33e4c898.376958",
+        "type": "debug",
+        "z": "2756154a1494e110",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1340,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "e29b75b3.7db9a8",
+        "type": "inject",
+        "z": "2756154a1494e110",
+        "d": true,
+        "name": "ON",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"deviceVirtualId\":\"a3419b5a556df1dbddhfsb\",\"deviceKey\":\"T'00T!tND&LW6EMO\",\"deviceName\":\"test\",\"operation\":\"SET\",\"payload\":{\"dps\":1,\"set\":true}}",
+        "payloadType": "json",
+        "x": 290,
+        "y": 1220,
+        "wires": [
+            [
+                "d02f0b73.f777d8"
+            ]
+        ]
+    },
+    {
+        "id": "e3848ac61e1ea66c",
+        "type": "inject",
+        "z": "2756154a1494e110",
+        "d": true,
+        "name": "OFF",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"deviceVirtualId\":\"a3419b5a556df1dbddhfsb\",\"deviceKey\":\"T'00T!tND&LW6EMO\",\"deviceName\":\"test\",\"operation\":\"SET\",\"payload\":{\"dps\":1,\"set\":false}}",
+        "payloadType": "json",
+        "x": 290,
+        "y": 1340,
+        "wires": [
+            [
+                "d02f0b73.f777d8"
+            ]
+        ]
+    },
+    {
+        "id": "inject_refresh_token",
+        "type": "inject",
+        "z": "2756154a1494e110",
+        "name": "Refresh Token",
+        "props": [],
+        "repeat": "3600",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "300",
+        "topic": "",
+        "x": 300,
+        "y": 1560,
+        "wires": [
+            [
+                "fn_sign_token"
+            ]
+        ]
+    },
+    {
+        "id": "fn_sign_token",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "Sign Token",
+        "func": "const crypto = global.get('crypto');\nconst client_id = 'pqwe4vjkhgfmtk83rw3g';\nconst secret = '995b3c24221842eeb95e19021e4a337b';\n\nconst t = Date.now().toString();\nconst method = 'GET';\nconst urlPath = '/v1.0/token?grant_type=1';\n\nconst stringToSign = method + '\\n' +\n    crypto.createHash('sha256').update('').digest('hex') + '\\n' +\n    '\\n' + urlPath;\n\nconst signStr = client_id + t + stringToSign;\nconst sign = crypto.createHmac('sha256', secret).update(signStr).digest('hex').toUpperCase();\n\nmsg.method = method;\nmsg.url = 'https://openapi-sg.iotbing.com' + urlPath;\nmsg.headers = { client_id, sign, t, sign_method: 'HMAC-SHA256' };\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 1560,
+        "wires": [
+            [
+                "http_get_token"
+            ]
+        ]
+    },
+    {
+        "id": "http_get_token",
+        "type": "http request",
+        "z": "2756154a1494e110",
+        "name": "Get Token",
+        "method": "use",
+        "ret": "obj",
+        "url": "",
+        "x": 710,
+        "y": 1560,
+        "wires": [
+            [
+                "fn_save_token"
+            ]
+        ]
+    },
+    {
+        "id": "fn_save_token",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "Save Token",
+        "func": "if (msg.payload.success) {\n    flow.set('tuya_access_token', msg.payload.result.access_token);\n    flow.set('tuya_token_expire', Date.now() + (msg.payload.result.expire_time * 1000));\n    node.status({fill:'green',shape:'dot',text:'Token Saved'});\n} else {\n    node.status({fill:'red',shape:'ring',text:'Token Error'});\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 1560,
+        "wires": [
+            [
+                "58aa5a0db6964c03"
+            ]
+        ]
+    },
+    {
+        "id": "fn_sign_device",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "Sign Device Request",
+        "func": "const crypto = global.get('crypto');\nconst client_id = 'pqwe4vjkhgfmtk83rw3g';\nconst secret = '995b3c24221842eeb95e19021e4a337b';\n\nlet access_token = flow.get('tuya_access_token');\nlet expire = flow.get('tuya_token_expire');\n\nif (!access_token || Date.now() > expire) {\n    node.status({fill:'red',shape:'ring',text:'No Token'});\n    return null;\n}\n\nconst method = 'GET';\nconst urlPath = '/v2.0/cloud/thing/a3419b5a556df1dbddhfsb/shadow/properties';\nconst query = 'codes=cur_voltage';\nconst t = Date.now().toString();\n\nconst stringToSign = method + '\\n' +\n    crypto.createHash('sha256').update('').digest('hex') + '\\n' +\n    '\\n' + urlPath + '?' + query;\n\nconst signStr = client_id + access_token + t + stringToSign;\nconst sign = crypto.createHmac('sha256', secret).update(signStr).digest('hex').toUpperCase();\n\nmsg.method = method;\nmsg.url = 'https://openapi-sg.iotbing.com' + urlPath + '?' + query;\nmsg.headers = { client_id, access_token, sign, t, sign_method: 'HMAC-SHA256' };\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 640,
+        "y": 1700,
+        "wires": [
+            [
+                "http_get_device"
+            ]
+        ]
+    },
+    {
+        "id": "http_get_device",
+        "type": "http request",
+        "z": "2756154a1494e110",
+        "name": "Get Voltage",
+        "method": "use",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 860,
+        "y": 1700,
+        "wires": [
+            [
+                "fn_extract_voltage",
+                "8ce491e33fb9eb17"
+            ]
+        ]
+    },
+    {
+        "id": "fn_extract_voltage",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "Extract Voltage",
+        "func": "try {\n    const props = msg.payload?.result?.properties || [];\n    const obj = props.find(p => p.code === 'cur_voltage');\n\n    // 2380 -> 238.0 V (umum)\n    const volt = obj ? Number(obj.value) / 10 : 0;\n\n    // simpan ke flow\n    flow.set(\"volt\", volt);\n\n    // ambil nilai lain yg sudah tersimpan\n    const amp = Number(flow.get(\"amp\") || 0);\n    const powerW = Number(flow.get(\"power\") || 0); // kita simpan power dalam W\n\n    // status dari ampere\n    const run = amp > 0.2; // threshold kecil biar gak flicker\n\n    // format untuk UI\n    const voltText = `${volt.toFixed(1)} V`;\n    const ampText = `${amp.toFixed(1)} A`;\n    const powerText = powerW >= 1000 ? `${(powerW / 1000).toFixed(1)} kW` : `${powerW.toFixed(0)} W`;\n\n    msg.payload = {\n        volt,\n        amp,\n        power: powerW,\n\n        run,\n        statusText: run ? \"RUN\" : \"STOP\",\n\n        // text siap tampil\n        voltText,\n        ampText,\n        powerText\n    };\n\n} catch (e) {\n    const amp = Number(flow.get(\"amp\") || 0);\n    const powerW = Number(flow.get(\"power\") || 0);\n    const run = amp > 0.2;\n\n    msg.payload = {\n        volt: 0,\n        amp,\n        power: powerW,\n\n        run,\n        statusText: run ? \"RUN\" : \"STOP\",\n\n        voltText: \"0.0 V\",\n        ampText: `${amp.toFixed(1)} A`,\n        powerText: powerW >= 1000 ? `${(powerW / 1000).toFixed(1)} kW` : `${powerW.toFixed(0)} W`\n    };\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1240,
+        "y": 1600,
+        "wires": [
+            [
+                "b297f45dcc2227f0",
+                "80668fa77e334637",
+                "d4edadddc3d4f1d1",
+                "panel_save_volt",
+                "toGaugeVolt_node"
+            ]
+        ]
+    },
+    {
+        "id": "inject_voltage_loop",
+        "type": "inject",
+        "z": "2756154a1494e110",
+        "name": "Loop Tegangan",
+        "props": [],
+        "repeat": "600",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 5,
+        "topic": "",
+        "x": 310,
+        "y": 1700,
+        "wires": [
+            [
+                "fn_sign_device",
+                "32beb195ef161d63",
+                "5b847e273e750cd8"
+            ]
+        ]
+    },
+    {
+        "id": "58aa5a0db6964c03",
+        "type": "debug",
+        "z": "2756154a1494e110",
+        "name": "Token",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1120,
+        "y": 1560,
+        "wires": []
+    },
+    {
+        "id": "b297f45dcc2227f0",
+        "type": "debug",
+        "z": "2756154a1494e110",
+        "name": "Voltage",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1460,
+        "y": 1460,
+        "wires": []
+    },
+    {
+        "id": "32beb195ef161d63",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "Sign Device Request",
+        "func": "const crypto = global.get('crypto');\nconst client_id = 'pqwe4vjkhgfmtk83rw3g';\nconst secret = '995b3c24221842eeb95e19021e4a337b  ';\n\nlet access_token = flow.get('tuya_access_token');\nlet expire = flow.get('tuya_token_expire');\n\nif (!access_token || Date.now() > expire) {\n    node.status({fill:'red',shape:'ring',text:'No Token'});\n    return null;\n}\n\nconst method = 'GET';\nconst urlPath = '/v2.0/cloud/thing/a3419b5a556df1dbddhfsb/shadow/properties';\nconst query = 'codes=cur_current';\nconst t = Date.now().toString();\n\nconst stringToSign = method + '\\n' +\n    crypto.createHash('sha256').update('').digest('hex') + '\\n' +\n    '\\n' + urlPath + '?' + query;\n\nconst signStr = client_id + access_token + t + stringToSign;\nconst sign = crypto.createHmac('sha256', secret).update(signStr).digest('hex').toUpperCase();\n\nmsg.method = method;\nmsg.url = 'https://openapi-sg.iotbing.com' + urlPath + '?' + query;\nmsg.headers = { client_id, access_token, sign, t, sign_method: 'HMAC-SHA256' };\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 640,
+        "y": 1860,
+        "wires": [
+            [
+                "a9861f458d06520b"
+            ]
+        ]
+    },
+    {
+        "id": "a9861f458d06520b",
+        "type": "http request",
+        "z": "2756154a1494e110",
+        "name": "Get Current",
+        "method": "use",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 860,
+        "y": 1860,
+        "wires": [
+            [
+                "0540f8e179ce4de1"
+            ]
+        ]
+    },
+    {
+        "id": "0540f8e179ce4de1",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "Extract Voltage",
+        "func": "try {\n    const props = msg.payload?.result?.properties || [];\n    const obj = props.find(p => p.code === 'cur_current'); // <-- benar\n\n    const amp = obj ? Number(obj.value) / 10 : 0;\n    flow.set(\"amp\", amp);\n\n    const volt = Number(flow.get(\"volt\") || 0);\n    const powerW = Number(flow.get(\"power\") || 0);\n\n    const run = amp > 0.2;\n\n    const voltText = `${volt.toFixed(1)} V`;\n    const ampText = `${amp.toFixed(1)} A`;\n    const powerText = powerW >= 1000 ? `${(powerW / 1000).toFixed(1)} kW` : `${powerW.toFixed(0)} W`;\n\n    msg.payload = {\n        volt,\n        amp,\n        power: powerW,\n\n        run,\n        statusText: run ? \"RUN\" : \"STOP\",\n\n        voltText,\n        ampText,\n        powerText\n    };\n\n} catch (e) {\n    const volt = Number(flow.get(\"volt\") || 0);\n    const powerW = Number(flow.get(\"power\") || 0);\n    const run = false;\n\n    msg.payload = {\n        volt,\n        amp: 0,\n        power: powerW,\n\n        run,\n        statusText: run ? \"RUN\" : \"STOP\",\n\n        voltText: `${volt.toFixed(1)} V`,\n        ampText: \"0.0 A\",\n        powerText: powerW >= 1000 ? `${(powerW / 1000).toFixed(1)} kW` : `${powerW.toFixed(0)} W`\n    };\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1020,
+        "y": 1920,
+        "wires": [
+            [
+                "caa716e689616afe",
+                "panel_save_amp",
+                "toGaugeAmp_node"
+            ]
+        ]
+    },
+    {
+        "id": "caa716e689616afe",
+        "type": "debug",
+        "z": "2756154a1494e110",
+        "name": "Arus",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1330,
+        "y": 1840,
+        "wires": []
+    },
+    {
+        "id": "5b847e273e750cd8",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "Sign Device Request",
+        "func": "const crypto = global.get('crypto');\nconst client_id = 'pqwe4vjkhgfmtk83rw3g';\nconst secret = '995b3c24221842eeb95e19021e4a337b';\n\nlet access_token = flow.get('tuya_access_token');\nlet expire = flow.get('tuya_token_expire');\n\nif (!access_token || Date.now() > expire) {\n    node.status({fill:'red',shape:'ring',text:'No Token'});\n    return null;\n}\n\nconst method = 'GET';\nconst urlPath = '/v2.0/cloud/thing/a3419b5a556df1dbddhfsb/shadow/properties';\nconst query = 'codes=cur_power';\nconst t = Date.now().toString();\n\nconst stringToSign = method + '\\n' +\n    crypto.createHash('sha256').update('').digest('hex') + '\\n' +\n    '\\n' + urlPath + '?' + query;\n\nconst signStr = client_id + access_token + t + stringToSign;\nconst sign = crypto.createHmac('sha256', secret).update(signStr).digest('hex').toUpperCase();\n\nmsg.method = method;\nmsg.url = 'https://openapi-sg.iotbing.com' + urlPath + '?' + query;\nmsg.headers = { client_id, access_token, sign, t, sign_method: 'HMAC-SHA256' };\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 2040,
+        "wires": [
+            [
+                "1eb92b601bfa5661"
+            ]
+        ]
+    },
+    {
+        "id": "1eb92b601bfa5661",
+        "type": "http request",
+        "z": "2756154a1494e110",
+        "name": "Get Power",
+        "method": "use",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 850,
+        "y": 2040,
+        "wires": [
+            [
+                "6fcc5b1bc46ae8e2"
+            ]
+        ]
+    },
+    {
+        "id": "6fcc5b1bc46ae8e2",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "Extract Voltage",
+        "func": "try {\n    const props = msg.payload?.result?.properties || [];\n    const obj = props.find(p => p.code === 'cur_power');\n\n    const powerW = obj ? Number(obj.value) / 10 : 0;\n    flow.set(\"power\", powerW);\n\n    const volt = Number(flow.get(\"volt\") || 0);\n    const amp = Number(flow.get(\"amp\") || 0);\n\n    const run = amp > 0.2;\n\n    const voltText = `${volt.toFixed(1)} V`;\n    const ampText = `${amp.toFixed(1)} A`;\n    const powerText = powerW >= 1000 ? `${(powerW / 1000).toFixed(1)} kW` : `${powerW.toFixed(0)} W`;\n\n    msg.payload = {\n        volt,\n        amp,\n        power: powerW,\n\n        run,\n        statusText: run ? \"RUN\" : \"STOP\",\n\n        voltText,\n        ampText,\n        powerText\n    };\n\n} catch (e) {\n    const volt = Number(flow.get(\"volt\") || 0);\n    const amp = Number(flow.get(\"amp\") || 0);\n    const run = amp > 0.2;\n\n    msg.payload = {\n        volt,\n        amp,\n        power: 0,\n\n        run,\n        statusText: run ? \"RUN\" : \"STOP\",\n\n        voltText: `${volt.toFixed(1)} V`,\n        ampText: `${amp.toFixed(1)} A`,\n        powerText: \"0 W\"\n    };\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1040,
+        "y": 2040,
+        "wires": [
+            [
+                "ba534c27e5210121",
+                "panel_save_power",
+                "toGaugePower_node"
+            ]
+        ]
+    },
+    {
+        "id": "ba534c27e5210121",
+        "type": "debug",
+        "z": "2756154a1494e110",
+        "name": "Daya",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1280,
+        "y": 2020,
+        "wires": []
+    },
+    {
+        "id": "80668fa77e334637",
+        "type": "ui-chart",
+        "z": "2756154a1494e110",
+        "group": "",
+        "name": "",
+        "label": "CHART",
+        "order": 6,
+        "chartType": "line",
+        "category": "payload",
+        "categoryType": "msg",
+        "xAxisLabel": "WAKTU",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "VOLT",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "0",
+        "ymax": "280",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": false,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": false,
+        "gridColor": [
+            "#ffffff"
+        ],
+        "gridColorDefault": false,
+        "width": "4",
+        "height": "4",
+        "className": "",
+        "interpolation": "linear",
+        "x": 1420,
+        "y": 1400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c74dada5c69d71c0",
+        "type": "ui-gauge",
+        "z": "2756154a1494e110",
+        "name": "",
+        "group": "",
+        "order": 4,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "2",
+        "height": "1",
+        "gtype": "gauge-tile",
+        "gstyle": "needle",
+        "title": "AMPERE (A) :",
+        "alwaysShowTitle": true,
+        "floatingTitlePosition": "top-left",
+        "units": "units",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "value"
+            },
+            {
+                "from": "31",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "value"
+            },
+            {
+                "from": "50",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "value"
+            }
+        ],
+        "min": 0,
+        "max": "63",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1520,
+        "y": 1960,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5f144554fd82095d",
+        "type": "ui-gauge",
+        "z": "2756154a1494e110",
+        "name": "",
+        "group": "",
+        "order": 5,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "4",
+        "height": "1",
+        "gtype": "gauge-tile",
+        "gstyle": "needle",
+        "title": "POWER (W) :",
+        "alwaysShowTitle": true,
+        "floatingTitlePosition": "top-left",
+        "units": "units",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "value"
+            },
+            {
+                "from": "750",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "value"
+            },
+            {
+                "from": "1280",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "value"
+            }
+        ],
+        "min": 0,
+        "max": "1600",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1520,
+        "y": 2140,
+        "wires": [
+            [
+                "67b64ada22ceecfa"
+            ]
+        ]
+    },
+    {
+        "id": "a9e1012c89f03b13",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "function 4",
+        "func": "let dps1;\n\nif (msg.payload?.dps?.[1] !== undefined) {\n    dps1 = msg.payload.dps[1];\n}\nelse if (msg.payload?.payload?.dps?.[1] !== undefined) {\n    dps1 = msg.payload.payload.dps[1];\n}\nelse if (msg.payload?.data?.dps?.[1] !== undefined) {\n    dps1 = msg.payload.data.dps[1];\n}\n\nif (dps1 === undefined) return null;\n\nconst state = dps1 === true ? \"ON\" : \"OFF\";\nflow.set(\"relay_state\", state);\n\nconst prev = context.get(\"prev_state\") || \"\";\nif (prev === state) return null;\n\ncontext.set(\"prev_state\", state);\nmsg.payload = state;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1100,
+        "y": 1340,
+        "wires": [
+            [
+                "caacb16994b9fb67",
+                "67b64ada22ceecfa",
+                "ed539029d2d156c2"
+            ]
+        ]
+    },
+    {
+        "id": "caacb16994b9fb67",
+        "type": "debug",
+        "z": "2756154a1494e110",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1340,
+        "y": 1360,
+        "wires": []
+    },
+    {
+        "id": "2a6d221447f705b2",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "PEMBANDING",
+        "func": "if (msg.payload <= '220')\n{\n    msg.payload = 'TUYA OFF';\n   \n}\nelse if (msg.payload > '220') {\n     return null;\n\n}\n\n\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1260,
+        "y": 1700,
+        "wires": [
+            [
+                "6c0b0e17e743a4bf",
+                "0aea2e89d5163c9c"
+            ]
+        ]
+    },
+    {
+        "id": "6c0b0e17e743a4bf",
+        "type": "debug",
+        "z": "2756154a1494e110",
+        "name": "Alarm",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1380,
+        "y": 1780,
+        "wires": []
+    },
+    {
+        "id": "0aea2e89d5163c9c",
+        "type": "play audio",
+        "z": "2756154a1494e110",
+        "name": "",
+        "voice": "4",
+        "x": 1210,
+        "y": 1800,
+        "wires": []
+    },
+    {
+        "id": "245ed182bb24957d",
+        "type": "comment",
+        "z": "2756154a1494e110",
+        "name": "Kontrol Tuya",
+        "info": "",
+        "x": 290,
+        "y": 1100,
+        "wires": []
+    },
+    {
+        "id": "e37512a249f5a4d8",
+        "type": "comment",
+        "z": "2756154a1494e110",
+        "name": "Monitor Tuya",
+        "info": "",
+        "x": 290,
+        "y": 1500,
+        "wires": []
+    },
+    {
+        "id": "8ce491e33fb9eb17",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "Extract Voltage",
+        "func": "try {\n    let props = msg.payload.result.properties;\n    let voltObj = props.find(p => p.code === 'cur_voltage');\n    msg.payload = voltObj ? voltObj.value / 10 : 0;\n} catch (e) {\n    msg.payload = 0;\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1060,
+        "y": 1720,
+        "wires": [
+            [
+                "2a6d221447f705b2"
+            ]
+        ]
+    },
+    {
+        "id": "d4edadddc3d4f1d1",
+        "type": "ui-gauge",
+        "z": "2756154a1494e110",
+        "name": "",
+        "group": "",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "2",
+        "height": "1",
+        "gtype": "gauge-tile",
+        "gstyle": "needle",
+        "title": "VOLT (V) :",
+        "alwaysShowTitle": true,
+        "floatingTitlePosition": "top-left",
+        "units": "units",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#ff0000",
+                "text": "",
+                "textType": "value"
+            },
+            {
+                "from": "198",
+                "color": "#00ff1e",
+                "text": "",
+                "textType": "value"
+            },
+            {
+                "from": "242",
+                "color": "#04ff00",
+                "text": "",
+                "textType": "value"
+            },
+            {
+                "from": "260",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "value"
+            }
+        ],
+        "min": 0,
+        "max": "270",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1770,
+        "y": 1620,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "panel_save_volt",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "PANEL - Save Volt",
+        "func": "let volt = Number(msg.payload?.volt);\nif (!Number.isFinite(volt)) volt = 0;\n\nflow.set(\"volt\", volt);\n\nmsg.payload = {\n  volt: flow.get(\"volt\") || 0,\n  amp: flow.get(\"amp\") || 0,\n  power: flow.get(\"power\") || 0\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1490,
+        "y": 1540,
+        "wires": [
+            [
+                "67b64ada22ceecfa",
+                "3003728cc3850875"
+            ]
+        ]
+    },
+    {
+        "id": "panel_save_amp",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "PANEL - Save Amp",
+        "func": "let amp = Number(msg.payload?.amp);\nif (!Number.isFinite(amp)) amp = 0;\n\nflow.set(\"amp\", amp);\n\nmsg.payload = {\n  volt: flow.get(\"volt\") || 0,\n  amp: flow.get(\"amp\") || 0,\n  power: flow.get(\"power\") || 0\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1350,
+        "y": 1900,
+        "wires": [
+            [
+                "67b64ada22ceecfa"
+            ]
+        ]
+    },
+    {
+        "id": "panel_save_power",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "PANEL - Save Power",
+        "func": "let power = Number(msg.payload?.power);\nif (!Number.isFinite(power)) power = 0;\n\nflow.set(\"power\", power);\n\nmsg.payload = {\n  volt: flow.get(\"volt\") || 0,\n  amp: flow.get(\"amp\") || 0,\n  power: flow.get(\"power\") || 0\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1280,
+        "y": 2080,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "toGaugeVolt_node",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "toGaugeVolt",
+        "func": "msg.payload = Number(msg.payload?.volt ?? 0);\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 1510,
+        "y": 1660,
+        "wires": [
+            [
+                "d4edadddc3d4f1d1",
+                "5c5d301d5ed25cfa"
+            ]
+        ]
+    },
+    {
+        "id": "toGaugeAmp_node",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "toGaugeAmp",
+        "func": "msg.payload = Number(msg.payload?.amp ?? 0);\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1210,
+        "y": 1940,
+        "wires": [
+            [
+                "c74dada5c69d71c0"
+            ]
+        ]
+    },
+    {
+        "id": "toGaugePower_node",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "toGaugePower",
+        "func": "msg.payload = Number(msg.payload?.power ?? 0);\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1240,
+        "y": 2160,
+        "wires": [
+            [
+                "5f144554fd82095d"
+            ]
+        ]
+    },
+    {
+        "id": "7f1be31f1d866d00",
+        "type": "ui-template",
+        "z": "2756154a1494e110",
+        "group": "",
+        "page": "2196ab1e1fd29c9c",
+        "ui": "",
+        "name": "CSS Global",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "/* ===== FORCE GROUP & TEMPLATE FULL HEIGHT (Dashboard 2.0) ===== */\n\n/* target group by class field = tilefull */\n.tilefull,\n.tilefull > *,\n.tilefull .nrdb-ui-group-card,\n.tilefull .nrdb-ui-group-content,\n.tilefull .nrdb-ui-widget,\n.tilefull .nrdb-ui-widget-content {\n  height: 100% !important;\n  min-height: 0 !important;\n}\n\n/* paksa widget-content jadi flex agar anaknya stretch */\n.tilefull .nrdb-ui-widget-content{\n  display:flex !important;\n}\n\n/* paksa semua anak di dalam widget-content ngisi tinggi */\n.tilefull .nrdb-ui-widget-content > *{\n  flex:1 1 auto !important;\n  height:100% !important;\n  min-height:0 !important;\n}\n\n/* khusus ui-template wrapper */\n.tilefull ui-template,\n.tilefull ui-template > *,\n.tilefull ui-template .pwrap,\n.tilefull ui-template .gwrap{\n  height:100% !important;\n  min-height:0 !important;\n}",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "page:style",
+        "className": "",
+        "x": 1130,
+        "y": 2420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "67b64ada22ceecfa",
+        "type": "ui-template",
+        "z": "2756154a1494e110",
+        "group": "ui_group_pompa_img_01",
+        "page": "",
+        "ui": "",
+        "name": "",
+        "order": 0,
+        "width": "4",
+        "height": "7",
+        "head": "",
+        "format": "<template>\n  <div class=\"wrap\">\n\n    <div class=\"hdr\">\n      <div class=\"hdr-l\">\n        <div class=\"hicon\">⚙</div>\n        <div>\n          <div class=\"htitle\">POMPA AIR</div>\n          <div class=\"hsub\"> PUMP MONITORING</div>\n        </div>\n      </div>\n      <div class=\"hdr-r\">\n        <div :class=\"['pill', running ? 'live' : 'stop']\">\n          <div class=\"dot\"></div>\n          <span>{{ running ? 'RUNNING' : 'STOPPED' }}</span>\n        </div>\n        <div class=\"clock\">{{ clock }}</div>\n      </div>\n    </div>\n\n    <div class=\"body\">\n      <div class=\"lpanel\">\n\n        <div class=\"sec\">\n          <div class=\"prow\">\n            <div :class=\"['pbtn','on', running ? 'act' : '']\" @click=\"sendPower(true)\">⏻ ON</div>\n            <div :class=\"['pbtn','off', !running ? 'act' : '']\" @click=\"sendPower(false)\">○ OFF</div>\n          </div>\n        </div>\n\n        <div class=\"sec\">\n          <div class=\"sec-title\">ELECTRICAL</div>\n          <div class=\"mrow\">\n            <span class=\"mname\">VOLTAGE</span>\n            <span class=\"mval\">{{ Number(volt).toFixed(1) }}</span>\n            <span class=\"munit\">V</span>\n          </div>\n          <div class=\"mrow warn\">\n            <span class=\"mname\">CURRENT</span>\n            <span :class=\"['mval', Number(amp) > 9 ? 'warn' : '']\">{{ Number(amp).toFixed(1) }}</span>\n            <span class=\"munit\">A</span>\n          </div>\n          <div class=\"mrow\">\n            <span class=\"mname\">POWER</span>\n            <span class=\"mval\">{{ Number(power).toFixed(2) }}</span>\n            <span class=\"munit\">kW</span>\n          </div>\n        </div>\n\n        <div class=\"sec\">\n          <div class=\"sec-title\">STATUS</div>\n          <div class=\"sboxes\">\n            <div class=\"sbox\">\n              <div class=\"sbox-lbl\">MODE</div>\n              <div class=\"sbox-val\">{{ running ? 'OPERASI' : 'STANDBY' }}</div>\n            </div>\n            <div class=\"sbox\">\n              <div class=\"sbox-lbl\">KONDISI</div>\n              <div :class=\"['sbox-val', running ? '' : 'red']\">{{ running ? 'RUNNING' : 'STOPPED' }}</div>\n            </div>\n            <div class=\"sbox\">\n              <div class=\"sbox-lbl\">RPM</div>\n              <div class=\"sbox-val amber\">{{ rpm }}</div>\n            </div>\n            <div class=\"sbox\">\n              <div class=\"sbox-lbl\">UPTIME</div>\n              <div class=\"sbox-val cyan\">{{ uptimeText }}</div>\n            </div>\n          </div>\n        </div>\n\n      </div>\n\n      <div class=\"rpanel\">\n        <div class=\"ck tl\"></div><div class=\"ck tr\"></div>\n        <div class=\"ck bl\"></div><div class=\"ck br\"></div>\n        <div class=\"ring\"></div>\n\n        <div class=\"pump-img-wrap\">\n          <img\n            class=\"pump-img\"\n            src=\"/image/pompa.png\"\n            @error=\"imgError = true\"\n            v-show=\"!imgError\"\n            alt=\"Pompa Air\"\n          />\n\n          <svg\n            v-show=\"imgError\"\n            style=\"width:70%;max-width:200px;\"\n            viewBox=\"0 0 110 145\"\n            fill=\"none\"\n            xmlns=\"http://www.w3.org/2000/svg\"\n          >\n            <rect x=\"28\" y=\"6\" width=\"54\" height=\"44\" rx=\"3\" fill=\"#0c1e28\" stroke=\"#193550\" stroke-width=\"1.2\"/>\n            <rect x=\"33\" y=\"11\" width=\"44\" height=\"34\" rx=\"2\" fill=\"#081218\" stroke=\"#1a3f58\"/>\n            <line x1=\"42\" y1=\"11\" x2=\"42\" y2=\"45\" stroke=\"#122030\" stroke-width=\".8\"/>\n            <line x1=\"52\" y1=\"11\" x2=\"52\" y2=\"45\" stroke=\"#122030\" stroke-width=\".8\"/>\n            <line x1=\"62\" y1=\"11\" x2=\"62\" y2=\"45\" stroke=\"#122030\" stroke-width=\".8\"/>\n            <line x1=\"72\" y1=\"11\" x2=\"72\" y2=\"45\" stroke=\"#122030\" stroke-width=\".8\"/>\n            <circle cx=\"55\" cy=\"28\" r=\"10\" fill=\"#08121a\" stroke=\"#00ff88\" stroke-width=\"1.2\"/>\n            <circle cx=\"55\" cy=\"28\" r=\"5\" fill=\"#0b1c28\" stroke=\"#00c468\"/>\n            <circle cx=\"55\" cy=\"28\" r=\"2\" fill=\"#00ff88\" opacity=\".7\"/>\n            <rect x=\"52\" y=\"50\" width=\"6\" height=\"14\" fill=\"#0d1e28\" stroke=\"#193550\" stroke-width=\".8\"/>\n            <rect x=\"18\" y=\"64\" width=\"74\" height=\"54\" rx=\"4\" fill=\"#0c1e28\" stroke=\"#193550\" stroke-width=\"1.2\"/>\n            <rect x=\"23\" y=\"69\" width=\"64\" height=\"44\" rx=\"3\" fill=\"rgba(0,100,180,.04)\" stroke=\"#1a3f58\"/>\n            <circle cx=\"55\" cy=\"91\" r=\"18\" fill=\"none\" stroke=\"#00ff88\" stroke-width=\".8\" stroke-dasharray=\"3 2.5\" opacity=\".3\"/>\n            <circle cx=\"55\" cy=\"91\" r=\"12\" fill=\"#081218\" stroke=\"#00c468\" stroke-width=\"1.2\"/>\n            <circle cx=\"55\" cy=\"91\" r=\"4\" fill=\"#00ff88\" opacity=\".5\"/>\n            <line x1=\"55\" y1=\"79\" x2=\"55\" y2=\"86\" stroke=\"#00c468\" stroke-width=\"1.5\"/>\n            <line x1=\"55\" y1=\"96\" x2=\"55\" y2=\"103\" stroke=\"#00c468\" stroke-width=\"1.5\"/>\n            <line x1=\"43\" y1=\"91\" x2=\"50\" y2=\"91\" stroke=\"#00c468\" stroke-width=\"1.5\"/>\n            <line x1=\"60\" y1=\"91\" x2=\"67\" y2=\"91\" stroke=\"#00c468\" stroke-width=\"1.5\"/>\n            <rect x=\"0\" y=\"80\" width=\"18\" height=\"22\" rx=\"1.5\" fill=\"#091018\" stroke=\"#193550\" stroke-width=\"1\"/>\n            <rect x=\"92\" y=\"80\" width=\"18\" height=\"22\" rx=\"1.5\" fill=\"#091018\" stroke=\"#193550\" stroke-width=\"1\"/>\n            <rect x=\"14\" y=\"118\" width=\"82\" height=\"14\" rx=\"2\" fill=\"#070e18\" stroke=\"#193550\" stroke-width=\"1\"/>\n            <rect x=\"22\" y=\"132\" width=\"66\" height=\"8\" rx=\"1\" fill=\"#060b14\" stroke=\"#111e30\" stroke-width=\".8\"/>\n          </svg>\n        </div>\n      </div>\n    </div>\n\n    <div class=\"foot\">\n      <div class=\"fs\"><div class=\"fsdot\"></div><span>MODBUS OK</span></div>\n      <span>UNIT: POMPA-01 | GDG-UTAMA-B1</span>\n      <span>v2.4.1</span>\n    </div>\n\n  </div>\n</template>\n\n<script>\n  export default {\n  data() {\n    return {\n      clock: '--:--:--',\n      running: false,\n      upSec: 0,\n      volt: 0,\n      amp: 0,\n      power: 0,\n      rpm: 0,\n      imgError: false,\n      cmdLock: false,\n      lastCmd: '-',\n      timerClock: null,\n      timerUptime: null,\n      timerSim: null,\n      unlockTimer: null\n    }\n  },\n  computed: {\n    uptimeText() {\n      const mm = String(Math.floor(this.upSec / 60)).padStart(2, '0')\n      const ss = String(this.upSec % 60).padStart(2, '0')\n      return `${mm}:${ss}`\n    }\n  },\n  methods: {\n    tick() {\n      this.clock = new Date().toLocaleTimeString('id-ID', { hour12: false })\n    },\n    rnd(a, b) {\n      return Math.random() * (b - a) + a\n    },\n    applyPowerState(on) {\n      const prev = this.running\n      this.running = !!on\n\n      if (!prev && this.running) {\n        this.upSec = 0\n      }\n\n      if (!this.running) {\n        this.rpm = 0\n      }\n    },\n    sendPower(on) {\n      if (this.cmdLock) return\n\n      this.cmdLock = true\n      this.lastCmd = on ? 'ON' : 'OFF'\n\n      this.send({ payload: on ? 'ON' : 'OFF' })\n\n      clearTimeout(this.unlockTimer)\n      this.unlockTimer = setTimeout(() => {\n        this.cmdLock = false\n      }, 3000)\n    }\n  },\n  watch: {\n    msg: {\n      deep: true,\n      handler(msg) {\n        if (!msg) return\n\n        const p = (msg && typeof msg.payload === 'object' && msg.payload !== null)\n        ? msg.payload\n        : {}\n        \n        if (p.volt !== undefined) this.volt = Number(p.volt) || 0\n        if (p.amp !== undefined) this.amp = Number(p.amp) || 0\n        if (p.power !== undefined) this.power = Number(p.power) || 0\n        \n        if (msg.payload === 'ON') {\n        this.applyPowerState(true)\n        this.cmdLock = false\n        } else if (msg.payload === 'OFF') {\n        this.applyPowerState(false)\n        this.cmdLock = false\n        }\n      }\n    }\n  },\n  mounted() {\n    this.tick()\n\n    this.timerClock = setInterval(() => {\n      this.tick()\n    }, 1000)\n\n    this.timerUptime = setInterval(() => {\n      if (this.running) this.upSec++\n    }, 1000)\n\n    this.timerSim = setInterval(() => {\n      if (!this.running) return\n      this.rpm = Math.round(this.rnd(2850, 2970))\n    }, 1600)\n  },\n  unmounted() {\n    clearInterval(this.timerClock)\n    clearInterval(this.timerUptime)\n    clearInterval(this.timerSim)\n    clearTimeout(this.unlockTimer)\n  }\n}\n</script>\n\n<style>\n:root {\n  --bg:     #070b14;\n  --panel:  #090e1a;\n  --border: #162040;\n  --bdr2:   #1e2e55;\n  --green:  #00ff88;\n  --gdim:   #00c468;\n  --red:    #ff3b3b;\n  --amber:  #ffb300;\n  --cyan:   #00e5ff;\n  --txt:    #9ecfb8;\n  --txtd:   #3a5570;\n  --glow:   0 0 12px rgba(0,255,136,.28);\n  --glow-r: 0 0 12px rgba(255,59,59,.32);\n}\n*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}\n.wrap{position:relative;z-index:1;width:100%;height:100%;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--border);font-family:'Rajdhani',sans-serif;color:var(--txt);}\n.wrap::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;z-index:3;background:linear-gradient(90deg,var(--green),rgba(0,255,136,.12) 55%,transparent);}\n.hdr{flex-shrink:0;display:flex;align-items:center;justify-content:space-between;padding:6px 14px;border-bottom:1px solid var(--border);background:rgba(0,0,0,.22);}\n.hdr-l{display:flex;align-items:center;gap:10px;}\n.hicon{width:30px;height:30px;flex-shrink:0;background:rgba(0,255,136,.07);border:1px solid rgba(0,255,136,.3);display:flex;align-items:center;justify-content:center;font-size:14px;box-shadow:var(--glow);}\n.htitle{font-family:'Orbitron';font-size:13px;font-weight:700;color:#fff;letter-spacing:2px;text-shadow:0 0 7px var(--green);line-height:1.2;}\n.hsub{font-size:9px;color:var(--txtd);letter-spacing:1.5px;}\n.hdr-r{display:flex;align-items:center;gap:7px;}\n.pill{display:flex;align-items:center;gap:5px;padding:3px 10px;border:1px solid;border-radius:2px;font-family:'Orbitron';font-size:8px;font-weight:700;letter-spacing:1px;}\n.pill.live{border-color:var(--green);color:var(--green);background:rgba(0,255,136,.07);}\n.pill.stop{border-color:var(--red);color:var(--red);background:rgba(255,59,59,.07);}\n.dot{width:6px;height:6px;border-radius:50%;}\n.pill.live .dot{background:var(--green);animation:blink 1.4s infinite;}\n.pill.stop .dot{background:var(--red);}\n@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}\n.clock{font-family:'Share Tech Mono';font-size:10px;color:var(--txtd);}\n.body{flex:1;display:flex;min-height:0;}\n.lpanel{width:260px;flex-shrink:0;display:flex;flex-direction:column;border-right:1px solid var(--border);overflow:hidden;}\n.sec{padding:6px 14px;border-bottom:1px solid var(--border);}\n.sec-title{font-family:'Orbitron';font-size:8px;font-weight:700;color:var(--gdim);letter-spacing:2px;display:flex;align-items:center;gap:5px;margin-bottom:6px;}\n.sec-title::before{content:'▶';font-size:7px;color:var(--green);}\n.prow{display:grid;grid-template-columns:1fr 1fr;gap:7px;}\n.pbtn{display:flex;align-items:center;justify-content:center;gap:5px;padding:7px 0;border:1.5px solid;border-radius:2px;font-family:'Orbitron';font-size:10px;font-weight:700;letter-spacing:2px;cursor:pointer;transition:all .18s;user-select:none;}\n.pbtn.on{border-color:var(--green);color:var(--green);background:rgba(0,255,136,.06);}\n.pbtn.off{border-color:var(--red);color:var(--red);background:rgba(255,59,59,.06);}\n.pbtn.on.act{background:rgba(0,255,136,.16);box-shadow:0 0 16px rgba(0,255,136,.4);}\n.pbtn.off.act{background:rgba(255,59,59,.16);box-shadow:0 0 16px rgba(255,59,59,.4);}\n.mrow{display:grid;grid-template-columns:72px 1fr 28px;align-items:center;padding:4px 8px;background:rgba(0,0,0,.28);border:1px solid var(--border);border-left:2px solid var(--green);gap:3px;margin-bottom:4px;}\n.mrow:last-child{margin-bottom:0;}\n.mrow.warn{border-left-color:var(--amber);}\n.mname{font-size:9px;font-weight:600;color:var(--txtd);letter-spacing:1px;text-transform:uppercase;}\n.mval{font-family:'Share Tech Mono';font-size:17px;color:var(--green);text-align:right;text-shadow:0 0 7px rgba(0,255,136,.4);line-height:1;}\n.mval.warn{color:var(--amber);text-shadow:0 0 7px rgba(255,179,0,.4);}\n.munit{font-size:10px;font-weight:600;color:var(--txtd);padding-left:2px;}\n.sboxes{display:grid;grid-template-columns:1fr 1fr;gap:4px;}\n.sbox{padding:5px 8px;background:rgba(0,0,0,.28);border:1px solid var(--border);}\n.sbox-lbl{font-size:8px;color:var(--txtd);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:2px;}\n.sbox-val{font-family:'Orbitron';font-size:12px;font-weight:700;color:var(--green);line-height:1;}\n.sbox-val.red{color:var(--red);}\n.sbox-val.amber{color:var(--amber);}\n.sbox-val.cyan{color:var(--cyan);}\n.rpanel{flex:1;position:relative;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#0a1a14 0%,#060c10 50%,#050810 100%);overflow:hidden;}\n.rpanel::before{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent,transparent 18px,rgba(0,255,136,.018) 18px,rgba(0,255,136,.018) 19px),repeating-linear-gradient(90deg,transparent,transparent 24px,rgba(0,255,136,.012) 24px,rgba(0,255,136,.012) 25px);}\n.rpanel::after{content:'';position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);width:60%;height:60px;border-radius:50%;background:rgba(0,255,136,.12);filter:blur(16px);pointer-events:none;z-index:1;}\n.ck{position:absolute;width:16px;height:16px;border-color:rgba(0,255,136,.5);border-style:solid;}\n.ck.tl{top:8px;left:8px;border-width:2px 0 0 2px;}\n.ck.tr{top:8px;right:8px;border-width:2px 2px 0 0;}\n.ck.bl{bottom:8px;left:8px;border-width:0 0 2px 2px;}\n.ck.br{bottom:8px;right:8px;border-width:0 2px 2px 0;}\n.pump-img-wrap{position:absolute;z-index:2;inset:0;display:flex;align-items:center;justify-content:center;animation:float 4s ease-in-out infinite;}\n@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}\n.pump-img{width:100%;height:100%;object-fit:contain;padding:8px;filter:drop-shadow(0 0 24px rgba(0,255,136,.25)) drop-shadow(0 8px 30px rgba(0,0,0,.9));}\n.ring{position:absolute;inset:0;pointer-events:none;z-index:1;background:linear-gradient(to bottom,transparent 0%,rgba(0,255,136,.04) 48%,rgba(0,255,136,.06) 50%,rgba(0,255,136,.04) 52%,transparent 100%);animation:pscan 5s linear infinite;}\n@keyframes pscan{0%{transform:translateY(-100%)}100%{transform:translateY(100%)}}\n.foot{flex-shrink:0;display:flex;justify-content:space-between;align-items:center;padding:4px 14px;border-top:1px solid var(--border);background:rgba(0,0,0,.25);}\n.foot span{font-family:'Share Tech Mono';font-size:8px;color:var(--txtd);}\n.fs{display:flex;align-items:center;gap:5px;}\n.fsdot{width:5px;height:5px;border-radius:50%;background:var(--green);animation:blink 1.4s infinite;}\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1860,
+        "y": 1880,
+        "wires": [
+            [
+                "ui_pompa_to_tuya_01"
+            ]
+        ]
+    },
+    {
+        "id": "ui_pompa_to_tuya_01",
+        "type": "function",
+        "z": "2756154a1494e110",
+        "name": "UI Pompa -> Tuya",
+        "func": "let cmd = msg.payload;\n\n// kadang dashboard kirim object\nif (typeof cmd === \"object\" && cmd !== null && cmd.payload !== undefined) {\n    cmd = cmd.payload;\n}\n\nif (cmd !== \"ON\" && cmd !== \"OFF\") return null;\n\nconst busyUntil = context.get(\"busyUntil\") || 0;\nif (Date.now() < busyUntil) return null;\n\nconst now = Date.now();\nconst lastCmd = context.get(\"lastCmd\") || \"\";\nconst lastTs = context.get(\"lastTs\") || 0;\n\nif ((now - lastTs) < 2000 && lastCmd === cmd) return null;\n\ncontext.set(\"lastCmd\", cmd);\ncontext.set(\"lastTs\", now);\ncontext.set(\"busyUntil\", now + 3000);\n\nmsg.payload = {\n    deviceVirtualId: \"a3419b5a556df1dbddhfsb\",\n    deviceKey: \"T'00T!tND&LW6EMO\",\n    deviceName: \"test\",\n    operation: \"SET\",\n    payload: {\n        dps: 1,\n        set: cmd === \"ON\"\n    }\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1670,
+        "y": 1300,
+        "wires": [
+            [
+                "e79257dce64082e1"
+            ]
+        ]
+    },
+    {
+        "id": "ed539029d2d156c2",
+        "type": "debug",
+        "z": "2756154a1494e110",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1580,
+        "y": 1820,
+        "wires": []
+    },
+    {
+        "id": "c3415af6dfe8a3e5",
+        "type": "ui-template",
+        "z": "2756154a1494e110",
+        "group": "",
+        "page": "2196ab1e1fd29c9c",
+        "ui": "",
+        "name": "CSS Global",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "format": ".tilefull,.tilefull>*,.tilefull .nrdb-ui-group-card,.tilefull .nrdb-ui-group-content,.tilefull .nrdb-ui-widget,.tilefull .nrdb-ui-widget-content{height:100%!important;min-height:0!important}.tilefull .nrdb-ui-widget-content{display:flex!important}.tilefull .nrdb-ui-widget-content>*{flex:1 1 auto!important;height:100%!important;min-height:0!important}.tilefull ui-template,.tilefull ui-template>*{height:100%!important;min-height:0!important}",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "page:style",
+        "x": 1400,
+        "y": 3760,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4618a4fff832d2a9",
+        "type": "comment",
+        "z": "2756154a1494e110",
+        "name": "Kontrol Tuya (ON/OFF dari inject test)",
+        "info": "",
+        "x": 560,
+        "y": 2440,
+        "wires": []
+    },
+    {
+        "id": "e79257dce64082e1",
+        "type": "rbe",
+        "z": "2756154a1494e110",
+        "name": "Block Same Command",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": false,
+        "property": "payload.payload.set",
+        "topi": "topic",
+        "x": 1780,
+        "y": 1500,
+        "wires": [
+            [
+                "e67898f717561f12"
+            ]
+        ]
+    },
+    {
+        "id": "e67898f717561f12",
+        "type": "delay",
+        "z": "2756154a1494e110",
+        "name": "Delay Command Pompa",
+        "pauseType": "rate",
+        "timeout": "2",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "2",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 2000,
+        "y": 1500,
+        "wires": [
+            [
+                "d02f0b73.f777d8"
+            ]
+        ]
+    },
+    {
+        "id": "3003728cc3850875",
+        "type": "debug",
+        "z": "2756154a1494e110",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 2020,
+        "y": 1620,
+        "wires": []
+    },
+    {
+        "id": "5c5d301d5ed25cfa",
+        "type": "debug",
+        "z": "2756154a1494e110",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 2060,
+        "y": 1720,
+        "wires": []
+    }
+]
