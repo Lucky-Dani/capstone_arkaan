@@ -1,9 +1,11 @@
 const { app, BrowserWindow } = require('electron');
 const RED = require('node-red');
 const http = require('http');
+const express = require('express');
 const path = require('path');
 
 let server;
+let expressApp;
 let win;
 
 function startNodeRed() {
@@ -16,11 +18,17 @@ function startNodeRed() {
 
     flowFile: "flows.json",    
 
-    functionGlobalContext: {}
+    functionGlobalContext: {
+      crypto: require("crypto")
+    }
   };
 
-  server = http.createServer();
+  expressApp = express();
+  server = http.createServer(expressApp);
   RED.init(server, settings);
+
+  expressApp.use(settings.httpAdminRoot, RED.httpAdmin);
+  expressApp.use(settings.httpNodeRoot, RED.httpNode);
 
   server.listen(1880, () => {
     console.log("Node-RED jalan di http://localhost:1880");
@@ -38,7 +46,7 @@ function createWindow() {
     autoHideMenuBar: true
   });
 
-  win.loadURL("http://localhost:1880/dashboard");
+  win.loadURL("http://localhost:1880/dashboard/tank-monitoring");
 
   win.maximize();
 }
